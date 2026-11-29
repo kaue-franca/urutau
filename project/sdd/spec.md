@@ -32,6 +32,6 @@ Closing: <done | refuted | abandoned → Dead ends> · Learned: <what goes to kn
 ## Done
 <!-- - Task 1 <title> — <one-line result> (<commit or log entry>) -->
 
-## Open questions
-<!-- Questions for the owner, and observations nothing explains yet (seen in: <Try n | Experiment n>). -->
+## Questions for the owner
+<!-- Only decisions the owner must make; observations nothing explains go to Open in knowledge.md. -->
 -

@@ -29,7 +29,7 @@ An AI agent writes fluent code and explanations much faster than anyone can chec
 | Owner's prediction on the experiment card; a miss shows a gap in the owner's picture of the work | `sdd/log.md` | S72 (unexpected results as a sign of cognitive debt) |
 | Complexity added, weighed against the effect; a bundle of changes taken apart | `sdd/log.md` | S71, S25 |
 | Dated, append-only log with `by:`; numbered decisions, superseded and never deleted | `sdd/log.md` | S19, S20 |
-| Known · Assumed; observations nothing explains yet kept as open questions | `sdd/knowledge.md`, `sdd/spec.md` | S02, S03, S08, S18, S25 |
+| Known · Open (assumed or unexplained, with what would check it); current beliefs only, history left to the log and git; about 30 lines per section | `sdd/knowledge.md` | S02, S03, S08, S18, S25; owner-preference (one job per file, size) |
 | Dead ends with "worth retrying if" | `sdd/knowledge.md` | S06, S07, S25 |
 | Map: the flow, why each file or folder exists, what it reads and feeds, a status that sets review depth; updated in the same commit; `Why:` line in code | `sdd/knowledge.md`, code | S53, S71, S72 |
 | Owner's explanation of the change at task close; files added and deleted listed | `sdd/spec.md` task card | S72, S64, S65 |

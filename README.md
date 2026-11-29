@@ -15,8 +15,9 @@ The method is plain Markdown read through `AGENTS.md`. To install or set it up, 
 | `sdd/` | This repository's own records: urutau is built with its own method. |
 
 ## A project's records (`sdd/`)
-- `spec.md`: the question, the success criteria, the one current task in detail, the next tasks in one line each, open questions.
-- `knowledge.md`: what is known (with evidence), what is assumed, dead ends, and the map: how the files fit together and why each exists.
-- `log.md`: append-only record of tries, experiments and decisions.
+Each file has one job:
+- `spec.md`, what we want and what we are doing: the question, the success criteria, the one current task in detail, next and done tasks in one line each, questions waiting for the owner.
+- `knowledge.md`, what we believe now: what is known (with evidence), what is open (assumed or unexplained), dead ends, and the map of how the files fit together. Lines that no longer hold are replaced, not kept.
+- `log.md`, what happened: an append-only record of tries, experiments and decisions.
 
 Version: `VERSION`. History: git tags and the decisions in `sdd/log.md`.

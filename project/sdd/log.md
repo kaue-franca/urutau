@@ -1,5 +1,5 @@
 # Log — {{PROJECT}}
-<!-- Append-only, newest at the bottom. Correct with ~~strikethrough~~ plus a new entry; never delete. by: owner | agent. Try, Experiment and Decision each count from 1. -->
+<!-- What happened, in order: the only append-only file, newest at the bottom. Correct with ~~strikethrough~~ plus a new entry; never delete. by: owner | agent. Try, Experiment and Decision each count from 1. -->
 
 <!-- Try: one line; it records what was seen and supports no claim (rule: Tries and experiments).
 ## Try 1 · <date> · by: <who> · <tried> → expected: <...> → got: <...> → next: <...>
@@ -18,7 +18,7 @@ Verdict: supported | refuted | inconclusive
 Reviewed by: <owner or an agent with no prior context>
 -->
 
-<!-- Decision:
+<!-- Decision: about five lines; details live in the commits.
 ## Decision 1 · <date> · by: <who> · <decision>
 Context · Options · Decision · Results seen: yes | no | n/a · Consequences (+/−) · Supersedes
 -->
