@@ -3,23 +3,21 @@ Why each rule exists, where it comes from and which AI failure it closes. Source
 Reading depth: **full** = whole text · **main** = main text · **partial** · **abstract** · **unread**. "Research agent" or "reviewer agent" = read by a sub-agent for this repo, not by the owner.
 
 ## The problem
-An AI agent writes fluent code and explanations much faster than anyone can check them. Without a method it reports numbers it never saw; tests an idea on the same data that suggested it; changes the metric or loosens a test until it "passes"; agrees with the owner instead of disagreeing with evidence; keeps code nobody knows the reason for; and explains itself in labels it made up. urutau turns scientific practices that counter exactly these failures into a few rules the agent follows and that can be checked in the files.
+An AI agent writes fluent code and explanations much faster than anyone can check them. Without a method it reports numbers it never saw; tests an idea on the same data that suggested it; changes the metric or loosens a test until it "passes"; agrees with the owner instead of disagreeing with evidence; keeps code nobody knows the reason for; and explains itself in labels it made up. It also produces code faster than the owner can understand it: the owner loses the picture of what each part is for and how the parts connect (cognitive debt), the reasons behind the work are never written down (intent debt), and system-level debts such as dead experimental code, patches on patches and unknown consumers pile up (S70, S71). Without that picture the owner can no longer judge the work, only approve it. urutau turns scientific practices that counter exactly these failures into a few rules the agent follows and that can be checked in the files.
 
 ## Rules → practice → sources
 | Rule | AI failure it closes | Scientific practice behind it | Sources |
 |---|---|---|---|
-| Evidence | reporting a number or fact never observed | traceability: every result points to commit, data, config, seed and command; claims stated so they can be checked | S07, S18, S25, S35 |
-| Predict, then check | a plausible explanation never tested; a too-good result accepted | testable claims: the expected result and what would refute it are written first; good results get the same scrutiny as bad ones | S02, S04, S06, S07, S11 |
-| Fixed target | silently changing goal, metric or split; weakening a test to make it pass | success criteria fixed before results; decision records saying whether results had been seen; tests never edited to pass | S02, S16, S20, S50 |
+| Evidence | reporting a number or fact never observed; a silent fallback that makes a failure look like a result | traceability: every result points to commit, data, config, seed and command; claims stated so they can be checked; failures reported, not hidden | S07, S18, S25, S35 |
+| Predict, then check | a plausible explanation never tested; a too-good result accepted; silently changing goal, measure or cases; weakening a test to make it pass | testable claims: the expected result, what would refute it and the success criteria are fixed before results; good results get the same scrutiny as bad ones; decision records say whether results had been seen; tests never edited to pass | S02, S04, S06, S07, S11, S16, S20, S50 |
 | Push back with evidence | agreeing with the owner (sycophancy); claims nobody reviewed | only evidence changes a conclusion; independent review before relying on a claim | S51, S01, S17, S24 |
-| One task, the owner's pace | too much autonomy; a long detailed plan that goes stale | iterate and check the model against the data; short, hand-written context | owner-preference; S04, S08 (iterative cycle), S34 |
-| Everything has a why | code generated and kept without a reason | know why something exists before keeping or removing it (Chesterton's fence) | S53, S25; owner-preference |
-| Rivals and a fair baseline | a gain that is an artifact; a weak baseline | multiple working hypotheses, always including a simple baseline and the boring explanations (bug, leakage, artifact, chance) | S05, S06, S07, S09, S21, S22, S38 |
-| Tries and experiments | tuning on the test set; making up the hypothesis after seeing the results | exploring is not confirming: a claim needs a pre-registered experiment on data not used to form the idea | S12, S13, S16, S23, S35, S37 |
-| Report every run | showing only the best run; hiding failures | report all runs, deviations and dead ends; estimate effect ± uncertainty instead of a pass/fail threshold; "no effect" only after an equivalence test | S07, S11, S12, S14, S15, S19, S26, S27 |
+| One task, the owner's pace | too much autonomy; a long detailed plan that goes stale; changes too large to review, so review turns into approval without reading | iterate and check the model against the data; short, hand-written context; steps the owner can review | owner-preference; S04, S08 (iterative cycle), S34, S71 |
+| Understanding is a deliverable | code produced faster than the owner can understand it; accepting output unexamined, with confidence that grows even when the agent is wrong ("cognitive surrender"); records that look like understanding without it | shared understanding (the "theory" of the system) treated as a deliverable, not a side effect; delegate only what an independent check would catch; the receiver's own summary at handoff (read-back) | S71, S64, S65, S56, S58; owner-preference (the owner asked for it) |
+| Everything has a why | code generated and kept without a reason; dead experimental code; patches stacked on patches; unknown consumers that make deleting feel unsafe; rewarding what is added over what is removed | know why something exists before keeping or removing it (Chesterton's fence); a map of what reads and feeds what; pay debt down: remove dead paths, fix causes instead of symptoms, reward deleting and lower complexity | S53, S70, S25; owner-preference |
+| Tries and experiments | tuning on the test set; making up the hypothesis after seeing the results; a gain that is an artifact; a weak baseline; showing only the best run; crediting a whole bundle of changes for a gain | exploring is not confirming: a claim needs a pre-registered experiment on data not used to form the idea; multiple working hypotheses, always including a simple baseline and the boring explanations (bug, leakage, artifact, chance); ablations; report all runs, deviations and dead ends with effect ± uncertainty; "no effect" only after an equivalence test | S05, S06, S07, S09, S11, S12, S13, S14, S15, S16, S19, S21, S22, S23, S25, S26, S27, S35, S37, S38, S70 |
 | Communication: language and plain words | labels and jargon the owner cannot follow | plain language; few acronyms; writers forget what readers do not know | S59, S60, S61, S62, S63; owner-preference (language) |
 | Communication: reports | burying the result; long confident text that inflates trust; misreading the task | main point first; facts apart from assumptions; restate the task before acting; first-person, calibrated uncertainty; no play-by-play of what was done | S55, S56, S57, S58, S64, S65, S66, S67, S68, S69 |
-| Conventions: git, uv | work that cannot be traced or reproduced | track provenance; one command regenerates results | S18; owner-preference |
+| Conventions: git (and uv in the global rules) | work that cannot be traced or reproduced | track provenance; one command regenerates results | S18; owner-preference |
 | Conventions: no AI attribution | — | — | owner-preference |
 
 ## Formats → sources
@@ -28,21 +26,24 @@ An AI agent writes fluent code and explanations much faster than anyone can chec
 | Task card: why, prediction, check with "fails if", steps | `sdd/spec.md` | S02, S04, S06 |
 | Success criteria that name the result that fails them | `sdd/spec.md` | S02, S06 |
 | Experiment card: rival explanations, "fails if", plan, already seen, search budget, smallest effect that matters, card commit, review | `sdd/log.md` | S06, S12, S15, S16, S38, S17 |
+| Owner's prediction on the experiment card; a miss shows a gap in the owner's picture of the work | `sdd/log.md` | S71 (unexpected results as a sign of cognitive debt) |
+| Complexity added, weighed against the effect; a bundle of changes taken apart | `sdd/log.md` | S70, S25 |
 | Dated, append-only log with `by:`; numbered decisions, superseded and never deleted | `sdd/log.md` | S19, S20 |
 | Known · Assumed; observations nothing explains yet kept as open questions | `sdd/knowledge.md`, `sdd/spec.md` | S02, S03, S08, S18, S25 |
 | Dead ends with "worth retrying if" | `sdd/knowledge.md` | S06, S07, S25 |
-| Why each file exists; `Why:` line in code | `sdd/knowledge.md`, code | S53 |
+| Map: the flow, why each file or folder exists, what it reads and feeds, a status that sets review depth; updated in the same commit; `Why:` line in code | `sdd/knowledge.md`, code | S53, S70, S71 |
+| Owner's explanation of the change at task close; files added and deleted listed | `sdd/spec.md` task card | S71, S64, S65 |
 | Self-contained, short `AGENTS.md`, no repo overview, critical rules first | project and global | S28–S34, S54 |
-| Session routine: say what you understood; then one step at a time: expected → do → evidence → commit → report | `project/method.md` | S04, S06, S19, S64, S65; owner-preference (pace) |
+| Session routine: say what you understood; then one step at a time: expected → do → evidence → map → commit → report; closing cleans up and ends with the owner's explanation | `project/method.md` | S04, S06, S19, S64, S65, S71; owner-preference (pace) |
+| Audit: files outside the map, files nothing reads, one-offs past their date; each deletion a claim that nothing changes, checked by the code tests and the reproduce command | `project/method.md` (session) | S53, S70, S02, S18 |
 | Numbered names only where other entries point to them (Task, Criterion, Try, Experiment, Decision) | `sdd/` | S20, S60; owner-preference |
 | Evidence tags `[checked]` `[source]` `[assumed]` | `sdd/knowledge.md` | S18, S55 |
 | Offer to set up urutau in a repo without it, never impose | `global/AGENTS.md` | owner-preference |
 | Install and setup written for an agent, independent of the tool | `INSTALL.md` | S28; owner-preference |
 | Planned procedure `grill`: one question at a time, the agent's own answer written first, "what would make you drop it", rivals, pre-mortem | procedure | S02, S05, S51, S52 |
-| Planned procedure `audit`: Chesterton's fence; deleting as a testable claim ("nothing changes") checked by the code tests | procedure | S53, S02, S18 |
 
 ## Sources
-URL = canonical link; "read at" = the copy actually read. Accessed 2026-10-26 (S01–S38) and 2026-11-22 (S50–S69).
+URL = canonical link; "read at" = the copy actually read. Accessed 2026-10-26 (S01–S38), 2026-11-22 (S50–S69) and 2026-11-29 (S70–S71).
 
 | ID | Source | URL | Depth | Principles used |
 |---|---|---|---|---|
@@ -104,6 +105,8 @@ URL = canonical link; "read at" = the copy actually read. Accessed 2026-10-26 (S
 | S67 | Anthropic, *Prompting Claude Fable 5.2* | https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2 | full (research agent) | say first what you will do; close with what was found, done and next; low-context reader; no terms made up during the work |
 | S68 | OpenAI, *GPT-5 prompting guide* | https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide.md | full (research agent) | restate the user's goal before acting; summarize completed work |
 | S69 | Budescu et al. 2009, interpretation of IPCC probability words | https://research.library.fordham.edu/psych_facultypubs/87 | abstract (research agent) | readers' reading of probability words departs from the official meaning even with the guide in hand |
+| S70 | Sculley et al., *Hidden Technical Debt in Machine Learning Systems*, NeurIPS 2015 | https://proceedings.neurips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf | full | debt lives at system level, where code-level practice misses it, and compounds silently; entanglement ("changing anything changes everything"); correction cascades; undeclared consumers; unstable and underused data dependencies (legacy, bundled, ε-features); glue code, pipeline jungles, dead experimental codepaths; configuration debt; reproducibility and cultural debt (reward deleting and lower complexity); leave-one-out checks; "how quickly can new members be brought up to speed?"; experience report, no measurement |
+| S71 | Storey, *From Technical Debt to Cognitive and Intent Debt: Rethinking Software Health in the Age of AI*, arXiv 2603.22106 v4, 2026 | https://arxiv.org/abs/2603.22106 | full | three interacting debts: technical (in code), cognitive (erosion of shared understanding, in people), intent (missing goals, constraints and rationale, in artifacts); AI generates code faster than people understand it and removes the friction that built understanding; cognitive surrender inflates confidence; signs: unexpected results, resistance to change, slow onboarding, bus factor; remedies: understanding as a deliverable, walkthroughs, intent-first workflows, decision records, executable intent, resist automating understanding; position paper, no remedy tested |
 
 ### Recorded, not yet read
 | ID | Source | URL | Why it may matter |
@@ -119,11 +122,17 @@ URL = canonical link; "read at" = the copy actually read. Accessed 2026-10-26 (S
 | S47 | Mohsenimofidi et al. 2026, Context engineering in OSS | https://arxiv.org/abs/2510.21413 | taxonomy of AGENTS.md content |
 | S48 | SEP, Reproducibility of Scientific Results | https://plato.stanford.edu/entries/scientific-reproducibility/ | reproducibility concepts |
 | S49 | Anthropic, Effective context engineering for AI agents | https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents | small context, just-in-time loading |
+| S72 | Naur, *Programming as Theory Building*, Microprocessing and Microprogramming 15(5), 1985 (cited by S71) | — (find a copy) | the program's real life is the theory in its builders' heads |
+| S73 | Shaw & Nave, *Thinking—Fast, Slow, and Artificial*, SSRN 6097646, 2026 (cited by S71) | — (SSRN 6097646) | cognitive surrender: adopting AI output with minimal scrutiny |
+| S74 | Bainbridge, *Ironies of Automation*, Automatica 1983 (reference from memory) | — (find a copy) | the more automated, the less able the human is to take over when it fails |
+| S75 | Slamecka & Graf 1978, the generation effect (reference from memory) | — (find a copy) | what people produce is remembered better than what they read |
+| S76 | Roediger & Karpicke 2006, the testing effect (reference from memory) | — (find a copy) | recalling builds memory better than re-reading |
 
 ## Evidence gaps
 - No study has tested science-based workflows for coding agents; urutau's effect is unknown until the pilot (success criterion on the pilot in `sdd/spec.md`).
 - Evidence on context files is mixed and comes from software tasks (S31, S32).
 - Pre-registration and checklists have little direct experimental support (S16, S24).
-- "One task, the owner's pace", part of "Everything has a why", the reply language and "no AI attribution" are owner preferences, not derived from a source.
+- "One task, the owner's pace", part of "Everything has a why", part of "Understanding is a deliverable", the reply language and "no AI attribution" are owner preferences, not derived from a source.
+- S70 is an experience report and S71 a position paper: both describe the problems well, but neither tests a remedy. The map, the owner's explanation, the owner's prediction and the audit are untested until the pilot; that producing an explanation builds understanding better than reading one (S75, S76) is not yet read for this repo.
 - No study tests the exact report shape "what I understood / result / how I know / next"; it follows a standard (S55) and vendor guidance (S67, S68), with study support only for its parts (S56, S58, S64–S66).
 - S35, S50–S52, S56, S57, S63, S65 and S69 were read only as abstract, table of contents or secondary source; S29, S53 and S54 only in part.
