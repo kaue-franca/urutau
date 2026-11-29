@@ -24,7 +24,7 @@
 - Codex loads `~/.codex/AGENTS.md` (masked by `AGENTS.override.md`) — would be checked by: a Codex session on this notebook
 - Devin CLI loads `~/.config/devin/AGENTS.md` as global rules (docs also name `~/.devin/global_rules.md`) — would be checked by: Criterion 4 on the work PC
 - Short reports (understood → result with inline sources → files → next, about ten lines) are easier to follow than the v0.4 draft's three-part shape without losing evidence — would be checked by: the owner's rating in the pilot (upkeep criterion)
-- The map, the owner's explanation at task close and the owner's prediction keep the owner's understanding current at a cost the owner accepts — would be checked by: the pilot (understanding and upkeep criteria); at the first closing (Task 20) the owner gave no explanation
+- The map, the owner's explanation at task close and the owner's prediction keep the owner's understanding current at a cost the owner accepts — would be checked by: the pilot (understanding and upkeep criteria); at the first closing (Task 20) an open request got "I don't know", while one question at a time, later the same day, got answers with gaps the agent could name (n = 1)
 - Producing an explanation builds understanding better than reading one (S76, S77, not yet read) — would be checked by: reading them; the pilot
 - Agents tend to patch symptoms and to add rather than remove — would be checked by: counting second patches on one spot and files added vs deleted per task in the pilot
 - S31's introduction reports a 7% developer-vs-generated gap that its results (+2.4% vs −2%) do not show, unexplained (seen in: the Phase 1 comparison, tag v0.1.0) — would be checked by: a later version of S31 or the authors

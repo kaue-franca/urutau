@@ -40,8 +40,8 @@ Closing: · Learned:
 - Task 8 Second consolidation, tag `v1.0` (serves all)
 
 ## Done
-- Task 21 One job per record file: knowledge holds current beliefs only, ~30 lines per section; questions for the owner only in spec; v0.7.0; owner's explanation asked at closing — Decision 29
-- Task 20 Understanding as a deliverable: seven rules, the map, shorter reports; v0.6.0; owner's explanation not given — Decisions 24–28
+- Task 21 One job per record file: knowledge holds current beliefs only, ~30 lines per section; questions for the owner only in spec; v0.7.0; owner explained it ("spec holds the contract and tasks, knowledge what is known now, log the history"); gaps: the Open section and the map, and why old lines go — Decision 29
+- Task 20 Understanding as a deliverable: seven rules, the map, shorter reports; v0.6.0; owner explained it later the same day ("I will be asked whether I understand the files; unknown ones go through an audit"); gaps: map row in the same commit, review depth by status, deletion proved by "nothing changes" — Decisions 24–28
 - Task 19 `[parallel]` steps and tasks run by sub-agents at the same time; v0.5.0 — Decision 23
 - Task 16 Domain-neutral wording in rules and skeletons (cases, measures, inputs, effort) — Decision 19
 - Task 15 Clear communication, fewer codes, independent of the agent tool — Decisions 16–18
