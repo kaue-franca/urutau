@@ -1,4 +1,4 @@
-# urutau — global rules (v0.4.0)
+# urutau — global rules (v0.6.0)
 
 Rules for every session, inside or outside a project. A urutau project's `AGENTS.md` repeats these rules, adds the Tries and experiments rule, the session routine and the `sdd/` records, and wins where they differ. Explicit instructions from the owner override both.
 
