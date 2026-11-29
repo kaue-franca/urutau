@@ -13,12 +13,17 @@
 - Jargon makes text harder to process and definitions do not fully undo it; made-up acronyms are rarely shared vocabulary [source: S59, S60] — 2026-11-22
 - Restating the task before acting (read-back, receiver's summary) reduced errors in clinical studies, none randomized [source: S64, S65] — 2026-11-22
 - Users over-trust confident AI answers, more so when they are long; first-person uncertainty reduces over-reliance [source: S56, S58] — 2026-11-22
+- In ML systems, debt hides at system level (entanglement, correction cascades, undeclared consumers, data dependencies, pipeline jungles, dead experimental codepaths, configuration) where code-level practice misses it; an experience report with no measurement [source: S70] — 2026-11-29
+- Storey proposes three interacting debts — technical (code), cognitive (people), intent (artifacts) — argues AI speeds up the last two, and names unexpected results as a sign of cognitive debt; a position paper that tests no remedy [source: S71] — 2026-11-29
 
 ## Assumed
 - A short, hand-written instruction file loaded in every session changes agent behaviour enough to matter for this method — would be checked by: the pilot (Criterion 5)
 - Codex loads `~/.codex/AGENTS.md` (masked by `AGENTS.override.md`) — would be checked by: a Codex session on this notebook
 - Devin CLI loads `~/.config/devin/AGENTS.md` as global rules (docs also name `~/.devin/global_rules.md`) — would be checked by: Criterion 4 on the work PC
 - The report shape (understood → result → how I know → next) helps the owner more than free-form replies — would be checked by: the owner's rating in the pilot (upkeep criterion)
+- The map, the owner's explanation at task close and the owner's prediction keep the owner's understanding current at a cost the owner accepts — would be checked by: the pilot (understanding and upkeep criteria)
+- Producing an explanation builds understanding better than reading one (S75, S76, not yet read) — would be checked by: reading them; the pilot
+- Agents tend to patch symptoms and to add rather than remove — would be checked by: counting second patches on one spot and files added vs deleted per task in the pilot
 
 ## Dead ends
 | What | Verdict | Why (1 line) | Evidence | Worth retrying if |
@@ -28,17 +33,23 @@
 | v0.1 split rules G1–G6 / R1–R15 | superseded | the two lists restated each other (~80 lines of overlap) | DEC-013 | — |
 | Rule numbers U1–U9 and coined codes (SC, TEST, TRY, H0/H1, M, L, E) | replaced by names | the owner could not follow replies full of codes | Decision 16 | — |
 | `project/modules/ml.md`, `rl.md` | removed | the method must work for any project; domain checklists become the owner's own skills | Decision 17 | a domain recurs across projects: `git show v0.1.0:modules/ml.md` for the v0.1 text; the v0.2 text is in commit f5c1624 |
+| Agent's tool and model in `by:` | not adopted | conflicts with no AI attribution | Decision 21 | a model change is suspected of changing results |
 | `scripts/` (install, setup, check), `skills/urutau-setup/`, `project/CLAUDE.md` | removed | tied to specific tools and out of date; an agent follows `INSTALL.md` instead | Decision 18 | `git show 8f64f1d:<path>` |
 | `PLAN.md`, `REFERENCES.md`, `references/`, `guide/index.html`, `CHANGELOG.md` | removed | v0 build history; `SCIENCE.md`, `sdd/log.md` and git tags hold what is still needed | Decision 17 | `git show v0.1.0:<path>` |
 
-## Why each file exists
-| Path | Why it exists | Status: core · support · one-off · legacy · ? |
-|---|---|---|
-| `global/AGENTS.md` | rules for every session on a machine | core |
-| `project/` | exactly what lands in a project: method, project section, sdd skeletons | core |
-| `INSTALL.md` | install, setup, update and removal steps for any agent | core |
-| `examples/churn-90d/` | a filled project to learn the format from | support |
-| `SCIENCE.md` | why each rule exists and its sources (Criterion 2) | core |
-| `sdd/` | this repo's own records | core |
-| `README.md`, `AGENTS.md`, `VERSION`, `LICENSE`, `.gitignore` | entry point, dev instructions, version, license, ignores | support |
-| `CLAUDE.md` | one-line pointer to `AGENTS.md` for the tool used in this repo today (`INSTALL.md` setup step 3) | support |
+## Map
+Flow: sources in `SCIENCE.md` → the rules in `project/method.md` → the same rules minus the experiment rule in `global/AGENTS.md`; `INSTALL.md` links `global/` on a machine and copies `project/` into a project; `examples/` shows a filled project; `sdd/` records this repo's own work.
+
+| Path | Why it exists | Reads → feeds | Status |
+|---|---|---|---|
+| `project/method.md` | the method a project receives | `SCIENCE.md` → a project's `AGENTS.md` block (via `INSTALL.md`) | core |
+| `project/AGENTS.md`, `project/sdd/` | skeletons of the project section and of the three records | the formats in `method.md` → a project's `AGENTS.md` and `sdd/` | core |
+| `global/AGENTS.md` | rules for every session on a machine | the rules in `method.md` → each tool's user-level instruction file | core |
+| `INSTALL.md` | install, setup, update and removal steps for any agent | `global/`, `project/`, `VERSION` → a machine or a project | core |
+| `SCIENCE.md` | why each rule exists and its sources (Criterion 2) | sources → the rules | core |
+| `sdd/` | this repo's own records | → every session here | core |
+| `examples/churn-90d/` | a filled project to learn the format from | the skeletons → readers | support |
+| `README.md` | entry point for people | → readers | support |
+| `AGENTS.md`, `CLAUDE.md` | instructions for developing this repo; one-line pointer for the tool used here (`INSTALL.md` setup step 3) | → agents working here | support |
+| `VERSION` | version stamped into installs | → `INSTALL.md`, the method and global headers | support |
+| `LICENSE`, `.gitignore` | license; ignored files | — | support |

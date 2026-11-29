@@ -10,7 +10,7 @@ Constraints: everything in files in English, replies in the owner's language; so
 - Criterion 2: every rule maps to a scientific practice and sources in `SCIENCE.md`, or is marked owner-preference. Fails if any rule has neither.
 - Criterion 3: given only the README and `INSTALL.md`, an agent with no prior context correctly states the project files and the session routine, and sets up a project. Fails on any wrong or missing item.
 - Criterion 4: after an agent installs urutau from `INSTALL.md` on a machine, a new session in each agent tool the owner uses there states the Evidence rule outside a project and the Tries and experiments rule inside one. Fails if any tool on any machine does not load it.
-- Criterion 5: the pilot meets four criteria, fixed before it starts — cold start (in a fresh session the agent states the current task, last result, open ideas and the last dead end from the files alone, fully correct in ≥ 4 of 5 sessions); cards first (≥ 90% of experiment cards committed before their results, by git history); tagged claims (100% of Known lines in `knowledge.md` carry an evidence tag); upkeep (the owner rates it acceptable in ≥ 4 of 5 sessions). Fails if any misses its threshold.
+- Criterion 5: the pilot meets five criteria, fixed before it starts — cold start (in a fresh session the agent states the current task, last result, open ideas and the last dead end from the files alone, fully correct in ≥ 4 of 5 sessions); cards first (≥ 90% of experiment cards committed before their results, by git history); tagged claims (100% of Known lines in `knowledge.md` carry an evidence tag); owner's understanding (in a fresh session, without opening files, the owner states the flow of the map and the purpose of 5 files drawn from it at random, at least 4 right, in ≥ 4 of 5 sessions; Decision 21); upkeep (the owner rates it acceptable in ≥ 4 of 5 sessions). Fails if any misses its threshold.
 
 ## Current task
 ### Task 18 Understanding as a deliverable, with fewer rules (serves the Question) · branch: task-18-understanding
@@ -34,10 +34,10 @@ Closing:
 
 ## Next tasks
 - Task 17 A second example outside data work (for instance a software or writing project), to show the method fits any project (serves the Question)
-- Task 12 Procedures `audit` and `grill` as plain Markdown any agent can follow (serves the Question)
+- Task 12 Procedure `grill` as plain Markdown any agent can follow: the agent asks about the map and the evidence, the owner answers first (serves the Question); the audit is now in the session routine
 - Task 13 Newcomer test of README + `INSTALL.md` (serves Criterion 3)
 - Task 14 Field tests: the owner's master's thesis repo, a repo with code, install on the work PC by an agent (serves Criterion 4)
-- Task 7 Pilot with the four criteria fixed before it starts; the master's thesis repo is a candidate (serves Criterion 5)
+- Task 7 Pilot with the five criteria fixed before it starts; the master's thesis repo is a candidate (serves Criterion 5)
 - Task 8 Second consolidation, tag `v1.0` (serves all)
 
 ## Done
