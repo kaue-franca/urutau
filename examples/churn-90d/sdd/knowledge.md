@@ -18,7 +18,7 @@
 | 3 notebooks in `notebooks/` (e.g. `scratch_2025.ipynb`) | deleted after an audit | one-off exploration, nothing imports it, code tests unchanged | Decision 2, commit 7c1d0e4 | `git show 7c1d0e4^:notebooks/scratch_2025.ipynb` |
 
 ## Map
-Flow: `data/raw/` → `churn/features.py` → `churn/rule.py` (baseline) and `churn/train.py` (GBM) → `churn/evaluate.py` → `results/`; `make results` runs it all.
+Flow: `data/raw/` → `churn/features.py` → `churn/rule.py` (baseline) and `churn/train.py` (GBM) → `churn/evaluate.py` → `results/`.
 
 | Path | Why it exists | Reads → feeds | Status |
 |---|---|---|---|
@@ -30,6 +30,5 @@ Flow: `data/raw/` → `churn/features.py` → `churn/rule.py` (baseline) and `ch
 | `configs/gbm.yaml` | search space and budget of Experiment 2 | — → train | core |
 | `churn/evaluate.py` | top-decile precision and the paired bootstrap of the gain | rule, train, `data/holdout/` → `results/` | core |
 | `churn/checks/leakage.py` | fails if a feature is written after the scoring date (Task 2) | features → code tests | support |
-| `Makefile` | `make results` regenerates every reported number (Criterion 3) | the steps above → `results/` | support |
 | `results/` | outputs of `make results`; regenerated, never edited | evaluate → reports | support |
-| `notebooks/ticket_timing.ipynb` | the look at ticket timestamps behind Try 4 | `data/raw/` → nothing | one-off: delete when Task 3 closes |
+| `notebooks/ticket_timing.ipynb` | the look at ticket timestamps behind Try 4 (added in Task 2) | `data/raw/` → nothing | one-off: delete when Task 3 closes |

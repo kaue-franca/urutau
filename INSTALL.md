@@ -11,12 +11,12 @@ Instructions for the AI agent asked to install, set up, update or remove urutau,
 2. `AGENTS.md` at the project root: first the text of `project/method.md` between `<!-- urutau:begin v<VERSION> -->` and `<!-- urutau:end -->`, with `{{VERSION}}` replaced by the content of `VERSION`; then the project section from `project/AGENTS.md`. Fill the project section only with what the repo or the owner tells you; leave `<…>` placeholders for the rest. If the project already had an `AGENTS.md`, keep its content in the project section.
 3. If the tool in use reads another file name instead of `AGENTS.md`, add that file with only a pointer to `AGENTS.md` (an import if the tool supports it).
 4. Copy `project/sdd/` to `sdd/`, replacing `{{PROJECT}}`; never overwrite an existing file. If the project keeps its own records elsewhere, propose to the owner how to move them into the three files.
-5. Python projects: set up with uv (`uv init`, `uv add`); if `pyproject.toml` exists, only `uv sync`; put the uv commands in the project section.
+5. Python projects: set up with uv (`uv init`, `uv add`); if `pyproject.toml` exists, only `uv sync`; put the uv commands in the project section's Commands and "uv only; never `pip install`" in its Constraints.
 6. With the owner: the question and success criteria in `sdd/spec.md`, Task 1 in detail, later tasks one line each; the map in `sdd/knowledge.md`, drafted from the tree, with each purpose confirmed by the owner and unknown ones marked `?` for the first audit. Record the setup choices as Decision 1 in `sdd/log.md`.
 7. Commit on the branch. Merge only when the owner asks.
 
 ## In a project: update
-Replace only the text between the urutau markers with the current `project/method.md` and version, show the owner the difference, and record a Decision in the project's `sdd/log.md`. If the skeletons in `project/sdd/` changed, propose converting the project's records to the new format without dropping any content.
+Replace only the text between the urutau markers with the current `project/method.md` and version, show the owner the difference, and record a Decision in the project's `sdd/log.md`. If the skeletons in `project/sdd/` changed, propose converting `spec.md` and `knowledge.md` to the new format without dropping any content; `log.md` stays as written, and new fields apply to new entries only.
 
 ## Remove
 Undo step 2 of the machine install (the import, link or marked block). In a project, remove the marked block from `AGENTS.md`; the `sdd/` records stay unless the owner asks otherwise.
