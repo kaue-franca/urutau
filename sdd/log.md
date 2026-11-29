@@ -118,3 +118,11 @@ Decision: fixed — (1) "uv only; never `pip install`" had left the method: `INS
 Not changed: (12) the agent's tool and model stay out of `by:` — `by: agent` names a role; naming the AI product in records is what the owner's no-attribution rule excludes; the owner can decide otherwise. (14) Limits are met by merging, not cutting: the method has 1,372 words and the global file 820 (v0.3.0: 1,060 and 636); the added text is the new content, and long rules may be followed less well (S33) — the pilot's upkeep criterion will show it. (8, part) Re-checking every Known line in each audit was left out as too costly.
 Results seen: no.
 Supersedes: the struck-through parts of Decision 21.
+
+## Decision 23 · 2026-11-29 · by: owner · Shorter reports: no "How I know" section
+Context: the owner found replies too long to follow; long replies add to what the owner must absorb (cognitive debt, S71) and raise trust without raising accuracy (S56).
+Options: keep the three-part report · drop the "How I know" section and put each point's source inline.
+Decision: reports fit in about ten lines, main point first; after a step: Result (each point with its source in a few words, or "assuming"), Files (added or deleted), Next (one step or one question); longer material goes into a file the report points to. The Evidence rule is unchanged: the source moves inline instead of into its own section. VERSION stays 0.4.0 (not yet released).
+Results seen: n/a.
+Consequences: (+) replies the owner can follow at a glance; (−) less room to explain how something was checked; the owner asks or opens the file when needed.
+Supersedes: the report shape of Decision 16 as restated in v0.4.0.
