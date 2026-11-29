@@ -13,7 +13,24 @@ Constraints: everything in files in English, replies in the owner's language; so
 - Criterion 5: the pilot meets four criteria, fixed before it starts — cold start (in a fresh session the agent states the current task, last result, open ideas and the last dead end from the files alone, fully correct in ≥ 4 of 5 sessions); cards first (≥ 90% of experiment cards committed before their results, by git history); tagged claims (100% of Known lines in `knowledge.md` carry an evidence tag); upkeep (the owner rates it acceptable in ≥ 4 of 5 sessions). Fails if any misses its threshold.
 
 ## Current task
-<!-- None: the next task is detailed with the owner. -->
+### Task 18 Understanding as a deliverable, with fewer rules (serves the Question) · branch: task-18-understanding
+Why: as agents add code, the owner loses track of what each file is for and how the files connect, and can no longer even ask what to delete. Storey (S71) names this cognitive debt (understanding lost in people) and intent debt (purpose not written down); Sculley (S70) lists the system-level debts that grow with it. The owner asked to fold both papers into the method, free to change anything, as long as the new version is better by the method's own rules and these papers.
+Pace for this task: task (owner's request: apply, commit and push).
+Prediction: 7 rules (≤ 9); global file 19 lines (≤ 20); method + the example's project section under 14 KiB; every clause of the v0.3.0 rules has a place in v0.4.0 or a stated reason for leaving; every rule has a row with sources in `SCIENCE.md`; an agent with no prior context finds no lost practice that stays unfixed.
+Check: `wc -l` and `wc -c` on the files; the clause-by-clause table in Decision 21; `grep` for old rule names outside the history; the independent review — fails if a limit is exceeded, a clause is unaccounted for, or the review finds a lost practice or a contradiction that stays unfixed.
+Steps:
+1. [x] Task card — check: committed before any method change
+2. [ ] Rules, communication, files and session in `project/method.md` and `global/AGENTS.md` — check: limits measured
+3. [ ] Skeletons, `INSTALL.md`, `README.md` — check: no old rule name left outside the history
+4. [ ] Example `examples/churn-90d/` in the new format — check: every new field shown at least once
+5. [ ] `SCIENCE.md`: S70, S71, rules and formats tables — check: every rule has a row with sources
+6. [ ] VERSION 0.4.0, Decision 21, pilot criterion, this repo's map — check: Decision 21 lists every old clause's new place
+7. [ ] Independent review by an agent with no prior context; fix what it finds — check: findings and fixes in the log
+8. [ ] The owner explains the change back; the agent points out the gaps — check: the owner's lines quoted below
+Result:
+Files:
+Owner's explanation:
+Closing:
 
 ## Next tasks
 - Task 17 A second example outside data work (for instance a software or writing project), to show the method fits any project (serves the Question)
