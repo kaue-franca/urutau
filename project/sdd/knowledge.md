@@ -8,11 +8,14 @@
 <!-- - <assumption> — would be checked by: <experiment or observation> -->
 
 ## Dead ends
-<!-- Refuted or abandoned ideas and tasks, and deleted code (rule: Report every run). -->
+<!-- Refuted or abandoned ideas and tasks, and deleted code (rule: Tries and experiments). -->
 | What | Verdict | Why (1 line) | Evidence | Worth retrying if |
 |---|---|---|---|---|
 
-## Why each file exists
-<!-- Non-code files and folders; code files carry their own `Why:` line (rule: Everything has a why). -->
-| Path | Why it exists | Status: core · support · one-off · legacy · ? |
-|---|---|---|
+## Map
+<!-- How the work fits together (rule: Understanding is a deliverable). First the flow in one line, then one row per file or folder, code included; a folder row covers files that share one purpose. Update it in the same commit that adds, moves or deletes a file.
+     Status sets how deeply the owner reviews it: core — the owner reads it and can explain it · support — the owner knows its purpose, what it reads and what it feeds · one-off — has a removal date or task · legacy or ? — the next audit decides. -->
+Flow: <source → step → output>
+
+| Path | Why it exists | Reads → feeds | Status |
+|---|---|---|---|
