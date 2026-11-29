@@ -22,7 +22,7 @@ Steps:
 5. [ ] Fill Result and Verdict of Experiment 2 in a new commit; owner review
 Result:
 Files: added `configs/gbm.yaml` (step 1); `notebooks/ticket_timing.ipynb` is deleted at closing
-Owner's explanation: · Gaps:
+Owner's explanation: · Differences:
 Closing: · Learned:
 
 ## Next tasks
