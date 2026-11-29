@@ -36,6 +36,7 @@ An AI agent writes fluent code and explanations much faster than anyone can chec
 | Self-contained, short `AGENTS.md`, no repo overview, critical rules first | project and global | S28–S34, S54 |
 | Session routine: say what you understood; then one step at a time: expected → do → evidence → map → commit → report; closing cleans up and ends with the owner's explanation | `project/method.md` | S04, S06, S19, S64, S65, S72; owner-preference (pace) |
 | Audit: files outside the map, rows whose file is gone, files, options and dependencies nothing uses, constraints or criteria with no running check; each deletion a claim that nothing changes, checked by the code tests and the reproduce command; proposed by the agent when the map has `?`, legacy or overdue rows | `project/method.md` (session) | S53, S71 ("periodically re-examine"; leave-one-out), S72 ("regular audits of the gap between documented intent and actual behavior"), S02, S18 |
+| `[parallel]` steps and tasks: four independence tests (no result needed from another, own files, no approval between, own check); one sub-agent each, started at the same time; the main agent checks, ticks and commits each | `project/method.md`, `global/AGENTS.md`, `sdd/spec.md` | S70; owner-preference |
 | Numbered names only where other entries point to them (Task, Criterion, Try, Experiment, Decision) | `sdd/` | S20, S60; owner-preference |
 | Evidence tags `[checked]` `[source]` `[assumed]` | `sdd/knowledge.md` | S18, S55 |
 | Offer to set up urutau in a repo without it, never impose | `global/AGENTS.md` | owner-preference |
@@ -43,7 +44,7 @@ An AI agent writes fluent code and explanations much faster than anyone can chec
 | Planned procedure `grill`: one question at a time, the agent's own answer written first, "what would make you drop it", rivals, pre-mortem | procedure | S02, S05, S51, S52 |
 
 ## Sources
-URL = canonical link; "read at" = the copy actually read. Accessed 2026-10-26 (S01–S38), 2026-11-22 (S50–S69) and 2026-11-29 (S71–S72).
+URL = canonical link; "read at" = the copy actually read. Accessed 2026-10-26 (S01–S38), 2026-11-22 (S50–S69), 2026-11-23 (S70) and 2026-11-29 (S71–S72).
 
 | ID | Source | URL | Depth | Principles used |
 |---|---|---|---|---|
@@ -105,6 +106,7 @@ URL = canonical link; "read at" = the copy actually read. Accessed 2026-10-26 (S
 | S67 | Anthropic, *Prompting Claude Fable 5.2* | https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2 | full (research agent) | say first what you will do; close with what was found, done and next; low-context reader; no terms made up during the work |
 | S68 | OpenAI, *GPT-5 prompting guide* | https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide.md | full (research agent) | restate the user's goal before acting; summarize completed work |
 | S69 | Budescu et al. 2009, interpretation of IPCC probability words | https://research.library.fordham.edu/psych_facultypubs/87 | abstract (research agent) | readers' reading of probability words departs from the official meaning even with the guide in hand |
+| S70 | Anthropic, *How we built our multi-agent research system* (2025) | https://www.anthropic.com/engineering/multi-agent-research-system | partial (search excerpts, read 2026-11-23) | sub-agents with their own context run independent directions at the same time; gains are largest on breadth-first work; most coding tasks have fewer truly parallel parts; more agents cost more tokens |
 | S71 | Sculley et al., *Hidden Technical Debt in Machine Learning Systems*, NeurIPS 2015 | https://proceedings.neurips.cc/paper_files/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf | full | debt lives at system level, where code-level practice misses it, and compounds silently; entanglement ("changing anything changes everything"); correction cascades; undeclared consumers; unstable and underused data dependencies (legacy, bundled, ε-features); glue code, pipeline jungles, dead experimental codepaths; configuration debt; reproducibility and cultural debt (reward deleting and lower complexity); leave-one-out checks; "how quickly can new members be brought up to speed?"; experience report, no measurement |
 | S72 | Storey, *From Technical Debt to Cognitive and Intent Debt: Rethinking Software Health in the Age of AI*, arXiv 2603.22106 v4, 2026 | https://arxiv.org/abs/2603.22106 | full | three interacting debts: technical (in code), cognitive (erosion of shared understanding, in people), intent (missing goals, constraints and rationale, in artifacts); AI generates code faster than people understand it and weakens the friction that built understanding; cognitive surrender inflates confidence; signs: unexpected results, resistance to change, slow onboarding, bus factor; remedies: understanding as a deliverable, walkthroughs, intent-first workflows, decision records, executable intent, resist automating understanding; position paper, no remedy tested |
 
@@ -135,4 +137,4 @@ URL = canonical link; "read at" = the copy actually read. Accessed 2026-10-26 (S
 - "One task, the owner's pace", part of "Everything has a why", part of "Understanding is a deliverable", the reply language and "no AI attribution" are owner preferences, not derived from a source.
 - S71 is an experience report and S72 a position paper: both describe the problems well, but neither tests a remedy. The map, the owner's explanation, the owner's prediction and the audit are untested until the pilot; that producing an explanation builds understanding better than reading one (S76, S77) is not yet read for this repo.
 - No study tests the exact report shape "what I understood / result / files / next" or the ten-line limit; it follows a standard (S55) and vendor guidance (S67, S68), with study support only for its parts (S56, S58, S64–S66).
-- S35, S50–S52, S56, S57, S63, S65 and S69 were read only as abstract, table of contents or secondary source; S29, S53 and S54 only in part.
+- S35, S50–S52, S56, S57, S63, S65, S69 and S70 were read only as abstract, table of contents or secondary source; S29, S53 and S54 only in part.
