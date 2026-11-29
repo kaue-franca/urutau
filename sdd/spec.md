@@ -46,7 +46,7 @@ Closing: · Learned:
 - Task 16 Domain-neutral wording in rules and skeletons (cases, measures, inputs, effort) — Decision 19
 - Task 15 Clear communication, fewer codes, independent of the agent tool — Decisions 16–18
 - Task 10 Method v0.2: nine named rules, skeletons, example, SCIENCE.md — PR #2
-- Task 9 v0.1 (two layers, 3-file sdd/, setup skill) — commits eb4a983, 304055c; superseded by v0.2 (Decision 13)
+- Task 9 v0.1 (two layers, 3-file sdd/, setup skill) — commits 9457bda, 79c5f94; superseded by v0.2 (Decision 13)
 - Tasks 0–6 Phases 0–6 — v0 delivered 2026-10-26 (Decision 5)
 
 ## Questions for the owner
