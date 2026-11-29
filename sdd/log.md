@@ -126,3 +126,10 @@ Decision: reports fit in about ten lines, main point first; after a step: Result
 Results seen: n/a.
 Consequences: (+) replies the owner can follow at a glance; (−) less room to explain how something was checked; the owner asks or opens the file when needed.
 Supersedes: the report shape of Decision 16 as restated in v0.4.0.
+
+## Decision 24 · 2026-11-29 · by: owner · Approve the owner's-understanding pilot criterion; close Task 18
+Context: Decisions 21–22 proposed a fifth pilot criterion (the owner states the map's flow, the purpose of 5 files drawn at random and why one Known line is believed, without opening files). At closing, asked to explain the change back, the owner answered "I don't know, tell me"; the agent walked the owner through the rule; the owner replied "approve" and asked to merge, without writing the explanation.
+Decision: the criterion is approved as proposed. Task 18 closes with the owner's explanation missing; this is recorded as an open question, not hidden.
+Results seen: no (no pilot yet).
+Consequences: (+) the pilot criteria are fixed before the pilot starts; (−) the first use of the new rule already shows the gap it targets, and closing without the explanation weakens it if it becomes the habit.
+Supersedes: "pending the owner's explicit approval" in Decision 22.
