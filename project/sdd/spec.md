@@ -22,7 +22,7 @@ Steps:
 3. [ ] [parallel] <another independent step: runs at the same time as step 2> — check: <...>
 Result: <observed vs predicted, with evidence>
 Files: <added · deleted>; every added file is in the map or deleted
-Owner's explanation: <in the owner's words, a few lines: how the changed part works and why> · Gaps: <what the agent found missing or wrong; an owner's prediction that missed is a gap: walk the owner through that part>
+Owner's explanation: <in the owner's words, a few lines: how the changed part works and why> · Differences: <where the owner's account and the work differ, and how each was settled: work changed or approved, or the owner shown something; an owner's prediction that missed counts>
 Closing: <done | refuted | abandoned → Dead ends> · Learned: <what goes to knowledge.md; what changes for the next tasks>
 
 ## Next tasks
