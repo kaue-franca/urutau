@@ -13,6 +13,20 @@ Constraints: everything in files in English, replies in the owner's language; so
 - Criterion 6: each skill in `skills/` is self-contained (no file outside its folder), its SKILL.md is under 500 lines, and it is found and used in every agent tool the owner uses; a deck or paper it produces passes its `check.py` (no errors, no overfull boxes, no broken references, fonts embedded), traces every number to the script or query that made it, and, for an executive deck, lets the owner state the recommendation and the ask from the slide titles alone; the owner rates the output "would use without redoing" in ≥ 2 of 3 test cases. Fails if any part fails.
 
 ## Current task
+### Task 22 Simpler method; the owner's explanation as alignment (serves the Question) · branch: task-22-simplify
+Why: the method grew to 1,733 words; and the owner's explanation at closing aligns two understandings, the agent's and the owner's: a difference can mean the agent did something it should not have, or the owner had not considered something (owner, 2026-11-29). It must also keep working on the work PC (Devin and Claude).
+Pace for this task: task (owner's request).
+Prediction: the method shrinks by at least 15% (≤ 1,470 words) with no practice lost; global file ≤ 20 lines; no tool name, absolute path or `@` import in `global/`, `project/`, `INSTALL.md` or `skills/`.
+Check: `wc -w`; clause-by-clause comparison by an agent with no prior context; `grep` for tool names — fails if under 15%, a practice is lost, or a tool-specific line remains.
+Steps:
+1. [x] Task card; tool-agnostic grep already clean (`grep -i claude|codex|devin|/home/|@import` on those folders: one conditional `~/.agents/skills/` line in `INSTALL.md`)
+2. [ ] Shorter method and global rules; alignment wording in the rule, skeleton and records
+3. [ ] Independent review; fixes; Decision; VERSION 0.8.0
+Result:
+Files:
+Owner's explanation: · Differences:
+Closing:
+
 ### Task 18 Presentation and paper skills (serves Criterion 6) · branch: task-18-presentation-skills
 Why: the owner wants to build executive and academic presentations and papers in LaTeX with an agent, following sourced good practice (data storytelling; paper and talk structure), from the same repo as the method.
 Prediction: two self-contained skills, `exec-deck` and `academic-writing`, each with a SKILL.md under 500 lines, pass Criterion 6 on the test cases of steps 5 and 6.
