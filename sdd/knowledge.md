@@ -16,6 +16,10 @@
 - In ML systems, debt hides at system level (entanglement, correction cascades, undeclared consumers, data dependencies, pipeline jungles, dead experimental codepaths, configuration) where code-level practice misses it; an experience report with no measurement [source: S71] — 2026-11-29
 - Storey proposes three interacting debts — technical (code), cognitive (people), intent (artifacts) — argues AI speeds up the last two, and names unexpected results as a sign of cognitive debt; a position paper that tests no remedy [source: S72] — 2026-11-29
 
+- Devin CLI loads skills from `.agents/skills/` and `~/.agents/skills/` (also `.devin/skills/`, `~/.config/devin/skills/`), in the SKILL.md format [source: docs.devin.ai/cli/extensibility/skills, read 2026-11-23] — 2026-11-23
+- Moloch v0.1.0 (TeX Live 2023, Ubuntu 24.04 packages) reports `Overfull \vbox (15.6pt too high)` on the Beamer title page even in a one-line document, in 16:9 and 4:3 [checked: minimal document built with lualatex, 2026-11-23] — 2026-11-23
+- In Beamer, `\item <text>` is read as an overlay specification and the item is never shown [checked: rendered pages of the deck template, 2026-11-23] — 2026-11-23
+
 ## Assumed
 - A short, hand-written instruction file loaded in every session changes agent behaviour enough to matter for this method — would be checked by: the pilot (Criterion 5)
 - Codex loads `~/.codex/AGENTS.md` (masked by `AGENTS.override.md`) — would be checked by: a Codex session on this notebook
@@ -25,6 +29,7 @@
 - The map, the owner's explanation at task close and the owner's prediction keep the owner's understanding current at a cost the owner accepts — would be checked by: the pilot (understanding and upkeep criteria)
 - Producing an explanation builds understanding better than reading one (S76, S77, not yet read) — would be checked by: reading them; the pilot
 - Agents tend to patch symptoms and to add rather than remove — would be checked by: counting second patches on one spot and files added vs deleted per task in the pilot
+- Moloch 2.x (TeX Live 2025 or later) no longer has the title-page Overfull — would be checked by: building the templates on the owner's notebook
 
 ## Dead ends
 | What | Verdict | Why (1 line) | Evidence | Worth retrying if |
@@ -49,6 +54,7 @@ Flow: sources in `SCIENCE.md` → the rules in `project/method.md` → the same 
 | `INSTALL.md` | install, setup, update and removal steps for any agent | `global/`, `project/`, `VERSION` → a machine or a project | core |
 | `SCIENCE.md` | why each rule exists and its sources (Criterion 2) | sources → the rules | core |
 | `sdd/` | this repo's own records | → every session here | core |
+| `skills/` | optional catalog of self-contained skills outside the method; each skill keeps its own sources (Decision 21, Criterion 6) | — → each tool's skills folder (via `INSTALL.md`) | support |
 | `examples/churn-90d/` | a filled project to learn the format from | the skeletons → readers | support |
 | `README.md` | entry point for people | → readers | support |
 | `AGENTS.md`, `CLAUDE.md` | instructions for developing this repo; one-line pointer for the tool used here (`INSTALL.md` setup step 3) | → agents working here | support |

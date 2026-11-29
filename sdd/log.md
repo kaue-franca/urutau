@@ -101,6 +101,29 @@ Results seen: n/a.
 Consequences: (+) no AI attribution in the repo's history; (−) old IDs in this log need the table; GitHub keeps the old commits of pull requests #1 and #2 on their pages.
 Supersedes: —
 
+## Decision 21 · 2026-11-23 · by: owner (chose option A) + agent · Optional `skills/` catalog outside the method; Criterion 6
+Context: the owner wants skills for executive presentations (data storytelling), academic presentations and papers, built in LaTeX, kept in this repo. The scope said "no domain-specific modules"; Decision 17 removed the ml and rl modules and Decision 18 removed `skills/urutau-setup/` because it was tied to one tool. Since then the SKILL.md format is an open standard read by several tools, Devin CLI included (`.agents/skills/`, `~/.agents/skills/`) [source: docs.devin.ai/cli/extensibility/skills, read 2026-11-23]. Plan and sources: the owner's planning doc of 2026-11-23.
+Options: (A) an optional `skills/` catalog in this repo, outside the method · (B) a separate repo for skills.
+Decision: (A). `skills/` holds self-contained skill folders in the Agent Skills format; `global/` and `project/` never name a skill, so the method stays domain-free. First two skills: `exec-deck` and `academic-writing` (paper and talk share one claims-to-evidence map, so they are one skill until its SKILL.md passes 500 lines). New Criterion 6 fixes how they are judged. `INSTALL.md` gets a skills section and VERSION goes to 0.4.0 in Task 18 step 7, when that file changes.
+Results seen: no (nothing built yet).
+Consequences: (+) one repo to version and install; skills reach every tool the owner uses; (−) the repo grows beyond the method; each skill carries its own copy of the small LaTeX base, so the copies must be kept identical.
+Supersedes: the "no domain-specific modules" part of the scope; the skills part of Decision 18 (its reason, tool lock-in, no longer holds for the SKILL.md format).
+
+## Decision 22 · 2026-11-23 · by: owner (request) + agent · Install steps for the optional skills; VERSION 0.4.0
+Context: Task 18 step 7; the owner asked to install the skills right after the templates. A change to `INSTALL.md` bumps `VERSION` and gets a Decision (repo convention).
+Decision: `INSTALL.md` gets "On a machine: optional skills": the agent finds its own tool's user-level skills folder in the tool's documentation, links each skill folder there (copy if links are not followed), reports missing LaTeX and Python tools without installing them unasked, and checks in a new session that the skills are listed. "Remove" also removes the links. Nothing names a specific tool. VERSION 0.4.0.
+Results seen: n/a.
+Consequences: (+) the skills reach any tool with a skills folder, through the same agent-driven install as the rules; (−) each machine still needs a person or agent session there to run it; the notebook was not reachable from this session.
+Supersedes: —
+
+## Decision 23 · 2026-11-23 · by: owner (request) + agent · `[parallel]` steps and tasks, run by sub-agents at the same time; VERSION 0.5.0
+Context: the owner often sees agents run independent work one item after another. He asked for a way to find work that can run in parallel, mark it with a `[parallel]` tag in steps or tasks, and instructions to start a sub-agent per item and mark it done. Limits: the global file is at 20 lines and the method at 9 rules (Criterion 1), and nothing may name a tool.
+Options: a tenth rule · a sentence in the "One task, the owner's pace" rule plus a procedure in the session routine.
+Decision: the second. The rule (global and project) says to mark and run independent work at the same time and check each result. The session routine gives the four tests (no result needed from another item of the group, separate files, no approval in between, its own check), the grouping (consecutive tagged steps; an untagged step closes the group), the dispatch (one sub-agent per step, all at once, each told its step, check and files and not to commit; without sub-agents, parallel calls or back to back, said plainly), and the closing (the main agent checks, ticks and commits each step; at pace `step` a group is one approval). Parallel tasks need the owner's approval and get one branch, one working copy (`git worktree`) and one card each. The spec skeleton shows the tag. Source S70 (multi-agent research system): parallel sub-agents pay off on independent work and cost more tokens, so "when unsure, leave it untagged".
+Results seen: n/a.
+Consequences: (+) independent work no longer waits in line; the main agent stays the single place that verifies and commits, so the one-commit-per-verified-step trail holds; (−) more tokens per group; sub-agents writing in the same working copy rely on the separate-files test; the "one current task" rule now has an owner-approved exception.
+Supersedes: —
+
 ## Decision 24 · 2026-11-29 · by: owner (approved: "apply these improvements", free to change anything if the new version is better) + agent · v0.6.0: understanding as a deliverable, seven rules
 Context: as agents add code, the owner loses track of what each file is for and how the files connect, and cannot even ask what to delete. Storey (S72) names this cognitive debt (understanding lost in people) and intent debt (purpose not written down) and argues AI speeds both up; Sculley (S71) lists the system-level debts that grow with them (dead experimental code, patches on patches, unknown consumers, bundled changes, complexity for tiny gains). urutau covered intent and the honesty of claims, but nothing kept the owner's own understanding current, and the method was at its limits (9 rules, 20 global lines).
 Options: add rules on top · merge rules to make room, then add one rule and fold the rest into the records and the routine.
@@ -133,3 +156,10 @@ Decision: the criterion is approved as proposed. Task 20 closes with the owner's
 Results seen: no (no pilot yet).
 Consequences: (+) the pilot criteria are fixed before the pilot starts; (−) the first use of the new rule already shows the gap it targets, and closing without the explanation weakens it if it becomes the habit.
 Supersedes: "pending the owner's explicit approval" in Decision 25.
+
+## Decision 28 · 2026-11-29 · by: owner (request: "update main with this new version") + agent · Merge two parallel lines of work; VERSION 0.6.0
+Context: Task 20 was built from commit 273b041 while another session had already pushed Tasks 18–19 (optional `skills/`, `[parallel]` steps), Decisions 21–23, source S70 and VERSION 0.5.0 to `master`; both used the same numbers.
+Decision: the unmerged work was renumbered before the merge — its Task 18 → Task 20, Decisions 21–24 → 24–27, sources S70–S76 → S71–S77, VERSION → 0.6.0; the branch name and its commit messages keep "Task 18" (already pushed, not rewritten). Content joined, nothing dropped: the `[parallel]` sentence is appended to the rewritten "One task, the owner's pace" rule; the parallel-work bullet sits in the session routine, now with "update the map"; `skills/` is a row of the map; Criteria 5 (five pilot criteria) and 6 (skills) both stand; the skills task stays current; the skills card gains the new closing fields.
+Results seen: n/a.
+Consequences: (+) both lines are in one version; limits hold (7 rules, global 19 lines, method + example section 10,512 bytes); (−) the method has 1,658 words, mostly from the parallel-work bullet, so a simplification pass is due; running work in parallel produces more output at once, which the owner must still be able to review (one report per group).
+Supersedes: —
