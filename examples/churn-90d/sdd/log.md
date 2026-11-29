@@ -15,8 +15,7 @@ Context: two definitions in use (cancel only; cancel or 30 days unpaid) · Optio
 Question: does our rebuild of the 21-day rule match the reported 0.21 top-decile precision?
 Rival explanations: ours matches within ±0.02 | ours differs | boring ones: different churn definition or date window
 Fails if: "matches" fails if |ours − 0.21| > 0.02 on 2025 data
-Owner's prediction: matches; the rule is simple
-Plan: 2025 data (already seen: aggregate rates only) · baseline = the rule · 200 bootstrap resamples · no search · complexity added: `churn/rule.py`, a few lines · decision: outside ±0.02 → find the difference before Task 3
+Plan: 2025 data (already seen: aggregate rates only) · baseline = the rule · 200 bootstrap resamples · no search · decision: outside ±0.02 → find the difference before Task 3
 Card committed at: 9b07d3e
 Result: 0.212 ± 0.011 (95% bootstrap CI) vs 0.21 reported
 Verdict: supported
