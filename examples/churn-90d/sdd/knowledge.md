@@ -4,11 +4,12 @@
 - The "no login in 21 days" rule reaches 0.212 ± 0.011 top-decile precision on 2025 data [checked: Experiment 1] — 2026-10-12
 - Leakage often explains gains of complex models over simple baselines [source: Kapoor & Narayanan 2023] — 2026-10-05
 - `events.login` logging did not change in 2025 (counts per day flat) [checked: Try 3] — 2026-10-07
-- ~~Support tickets predict churn [assumed]~~ → the signal was leakage (Open questions, `last_ticket_date`)
 
-## Assumed
+## Open
 - 2024–2026 behaviour is stable enough to train on (no product change) — would be checked by: per-quarter error on validation
 - Reactivated accounts behave like new accounts — would be checked by: a try comparing precision for each group on validation
+- `last_ticket_date` is filled after cancellation for 18% of churners; why the ticket system writes it late is unexplained (seen in: Try 4) — would be checked by: asking the ticket system's owner
+- Churn rate drops 40% in December 2025 only, unexplained (seen in: Try 2) — would be checked by: the owner's answer below
 
 ## Dead ends
 | What | Verdict | Why (1 line) | Evidence | Worth retrying if |

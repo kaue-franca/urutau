@@ -33,8 +33,6 @@ Closing: · Learned:
 - Task 1 Rebuild the rule as baseline — reproduced 0.212 ± 0.011 vs 0.21 reported (Experiment 1)
 - Task 2 Leakage audit of the feature set — `last_ticket_date` and `days_to_renewal` dropped (Try 4)
 
-## Open questions
-- Are reactivated accounts the same population as new ones? (assumed, not checked)
-- Blocker: owner approval to look at the holdout once for Experiment 2.
-- `last_ticket_date` is filled after cancellation for 18% of churners — seen in: Try 4 (feature dropped); why does the ticket system write it late?
-- Churn rate drops 40% in December 2025 only — seen in: Try 2; asked the owner
+## Questions for the owner
+- May the agent look at the holdout once for Experiment 2? (blocks Task 3, step 3)
+- Was there a campaign or billing change in December 2025? (churn dropped 40% that month only, Try 2)
