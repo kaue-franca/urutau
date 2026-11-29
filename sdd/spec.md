@@ -26,7 +26,8 @@ Steps:
 5. [x] `SCIENCE.md`: S70, S71, rules and formats tables — check: every rule has a row with sources
 6. [x] VERSION 0.4.0, Decision 21, pilot criterion, this repo's map — check: Decision 21 lists every old clause's new place
 7. [x] Independent review by an agent with no prior context; fix what it finds — check: findings and fixes in the log
-8. [ ] The owner explains the change back; the agent points out the gaps — check: the owner's lines quoted below
+8. [x] Shorter reports (owner's request): no "How I know" section, sources inline, about ten lines — check: same text in both rule files; global still ≤ 20 lines
+9. [ ] The owner explains the change back; the agent points out the gaps — check: the owner's lines quoted below
 Result: as predicted on the limits — 7 rules, global 19 lines, method + example section 8,919 bytes; every old clause placed (Decision 21, corrected by Decision 22); every rule has sources. Not predicted: the text grew (method 1,060 → 1,372 words), and the review found 15 issues (none blocking), fixed or answered in Decision 22.
 Files: added none · deleted none · changed: `global/`, `project/`, `INSTALL.md`, `README.md`, `SCIENCE.md`, `VERSION`, `examples/churn-90d/`, `sdd/`
 Owner's explanation:

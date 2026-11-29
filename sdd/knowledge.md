@@ -20,7 +20,8 @@
 - A short, hand-written instruction file loaded in every session changes agent behaviour enough to matter for this method — would be checked by: the pilot (Criterion 5)
 - Codex loads `~/.codex/AGENTS.md` (masked by `AGENTS.override.md`) — would be checked by: a Codex session on this notebook
 - Devin CLI loads `~/.config/devin/AGENTS.md` as global rules (docs also name `~/.devin/global_rules.md`) — would be checked by: Criterion 4 on the work PC
-- The report shape (understood → result → how I know → next) helps the owner more than free-form replies — would be checked by: the owner's rating in the pilot (upkeep criterion)
+- ~~The report shape (understood → result → how I know → next) helps the owner more than free-form replies~~ → replaced by the shorter shape below (Decision 23)
+- Short reports (understood → result with inline sources → files → next, about ten lines) are easier to follow than the v0.4 draft's three-part shape without losing evidence — would be checked by: the owner's rating in the pilot (upkeep criterion)
 - The map, the owner's explanation at task close and the owner's prediction keep the owner's understanding current at a cost the owner accepts — would be checked by: the pilot (understanding and upkeep criteria)
 - Producing an explanation builds understanding better than reading one (S75, S76, not yet read) — would be checked by: reading them; the pilot
 - Agents tend to patch symptoms and to add rather than remove — would be checked by: counting second patches on one spot and files added vs deleted per task in the pilot
