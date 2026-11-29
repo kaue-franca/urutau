@@ -1,4 +1,5 @@
 # Log (append-only; correct by ~~strikethrough~~, never delete)
+<!-- Entries before Decision 16 in log.md use the old vocabulary: AC/SC = success criterion, EXP/TEST = experiment, EXPL/TRY = try, R1–R15/G1–G6/U1–U9 = rules now named, M1–M13 = scientific practices (now named in SCIENCE.md), E1–E4 = the four pilot criteria in Criterion 5, DEC-nnn = Decision n, T-nn = Task n, "s2" = step 2, Phase n = v0 build phase (PLAN.md, in tag v0.1.0). -->
 
 ## DEC-001 · 2026-10-26 · Adopt PLAN.md v0.2 and its §7 defaults provisionally
 Context: Phase 0 needs concrete names before the owner reviews §7.
@@ -163,3 +164,7 @@ Decision: the unmerged work was renumbered before the merge — its Task 18 → 
 Results seen: n/a.
 Consequences: (+) both lines are in one version; limits hold (7 rules, global 19 lines, method + example section 10,512 bytes); (−) the method has 1,658 words, mostly from the parallel-work bullet, so a simplification pass is due; running work in parallel produces more output at once, which the owner must still be able to review (one report per group).
 Supersedes: —
+
+## Decision 29 · 2026-11-29 · by: owner (request) + agent · One job per record file; VERSION 0.7.0
+Context: `knowledge.md` kept struck-through lines, so it grew like a second log; open questions sat in both `spec.md` and `knowledge.md`. Decision: `spec.md` = what we want and are doing (questions only for the owner); `knowledge.md` = what we believe now (Known · Open · Dead ends · Map), lines that no longer hold replaced or deleted, ~30 lines per section, trimmed by the audit; `log.md` = what happened, the only append-only file, Decisions about five lines. Here: 2 open questions duplicated Open lines and were deleted, 3 moved to Open (one merged into an existing line), the struck line deleted, the vocabulary legend moved from `spec.md` to the `log.md` header. Results seen: `spec.md` 1,777 → 1,482 words, `knowledge.md` 1,297 → 1,364 (it received the moved lines), method 1,658 → 1,733.
+Consequences: (+) each fact has one home; (−) old text of a belief is only in git. Supersedes: "superseded lines are struck through, never deleted" for `knowledge.md`.

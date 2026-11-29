@@ -9,26 +9,26 @@
 - Claude Code loads `@` imports from `~/.claude/CLAUDE.md` without a prompt, and nested project imports (`CLAUDE.md` → `@AGENTS.md` → `@<file>`) [checked: fresh-HOME test 2026-10-26; EXPL-001 in log.md] — 2026-11-22
 - Claude Code resolves an `@path` relative to the file that contains it [source: S29, read by a reviewer agent 2026-11-22] — 2026-11-22
 - uv ignores `pip.conf`; it uses `UV_DEFAULT_INDEX`, `HTTPS_PROXY`, `UV_SYSTEM_CERTS`, `SSL_CERT_FILE`, and downloads Python from GitHub unless told otherwise [source: docs.astral.sh/uv, read by a reviewer agent] — 2026-11-22
-- The global rules are installed on the owner's personal notebook: `~/.claude/CLAUDE.md` imports `global/AGENTS.md` and `~/.codex/AGENTS.md` links to it; the old setup-skill link was removed [checked: `ls -la` and file contents, 2026-11-22] — 2026-11-22
+- The global rules are installed on the owner's personal notebook: `~/.claude/CLAUDE.md` imports `global/AGENTS.md` and `~/.codex/AGENTS.md` links to it; the old setup-skill link was removed [checked: `ls -la` and file contents, 2026-11-29] — 2026-11-29
 - Jargon makes text harder to process and definitions do not fully undo it; made-up acronyms are rarely shared vocabulary [source: S59, S60] — 2026-11-22
 - Restating the task before acting (read-back, receiver's summary) reduced errors in clinical studies, none randomized [source: S64, S65] — 2026-11-22
 - Users over-trust confident AI answers, more so when they are long; first-person uncertainty reduces over-reliance [source: S56, S58] — 2026-11-22
 - In ML systems, debt hides at system level (entanglement, correction cascades, undeclared consumers, data dependencies, pipeline jungles, dead experimental codepaths, configuration) where code-level practice misses it; an experience report with no measurement [source: S71] — 2026-11-29
 - Storey proposes three interacting debts — technical (code), cognitive (people), intent (artifacts) — argues AI speeds up the last two, and names unexpected results as a sign of cognitive debt; a position paper that tests no remedy [source: S72] — 2026-11-29
-
 - Devin CLI loads skills from `.agents/skills/` and `~/.agents/skills/` (also `.devin/skills/`, `~/.config/devin/skills/`), in the SKILL.md format [source: docs.devin.ai/cli/extensibility/skills, read 2026-11-23] — 2026-11-23
 - Moloch v0.1.0 (TeX Live 2023, Ubuntu 24.04 packages) reports `Overfull \vbox (15.6pt too high)` on the Beamer title page even in a one-line document, in 16:9 and 4:3 [checked: minimal document built with lualatex, 2026-11-23] — 2026-11-23
 - In Beamer, `\item <text>` is read as an overlay specification and the item is never shown [checked: rendered pages of the deck template, 2026-11-23] — 2026-11-23
 
-## Assumed
+## Open
 - A short, hand-written instruction file loaded in every session changes agent behaviour enough to matter for this method — would be checked by: the pilot (Criterion 5)
 - Codex loads `~/.codex/AGENTS.md` (masked by `AGENTS.override.md`) — would be checked by: a Codex session on this notebook
 - Devin CLI loads `~/.config/devin/AGENTS.md` as global rules (docs also name `~/.devin/global_rules.md`) — would be checked by: Criterion 4 on the work PC
-- ~~The report shape (understood → result → how I know → next) helps the owner more than free-form replies~~ → replaced by the shorter shape below (Decision 26)
 - Short reports (understood → result with inline sources → files → next, about ten lines) are easier to follow than the v0.4 draft's three-part shape without losing evidence — would be checked by: the owner's rating in the pilot (upkeep criterion)
-- The map, the owner's explanation at task close and the owner's prediction keep the owner's understanding current at a cost the owner accepts — would be checked by: the pilot (understanding and upkeep criteria)
+- The map, the owner's explanation at task close and the owner's prediction keep the owner's understanding current at a cost the owner accepts — would be checked by: the pilot (understanding and upkeep criteria); at the first closing (Task 20) the owner gave no explanation
 - Producing an explanation builds understanding better than reading one (S76, S77, not yet read) — would be checked by: reading them; the pilot
 - Agents tend to patch symptoms and to add rather than remove — would be checked by: counting second patches on one spot and files added vs deleted per task in the pilot
+- S31's introduction reports a 7% developer-vs-generated gap that its results (+2.4% vs −2%) do not show, unexplained (seen in: the Phase 1 comparison, tag v0.1.0) — would be checked by: a later version of S31 or the authors
+- With the project inside the session scratchpad (`/tmp/claude-1000/…`), Claude Code loaded no project CLAUDE.md at all, unexplained (seen in: EXPL-001 in log.md) — would be checked by: the same test with the project outside `/tmp`
 - Moloch 2.x (TeX Live 2025 or later) no longer has the title-page Overfull — would be checked by: building the templates on the owner's notebook
 
 ## Dead ends
@@ -39,7 +39,7 @@
 | v0.1 split rules G1–G6 / R1–R15 | superseded | the two lists restated each other (~80 lines of overlap) | DEC-013 | — |
 | Rule numbers U1–U9 and coined codes (SC, TEST, TRY, H0/H1, M, L, E) | replaced by names | the owner could not follow replies full of codes | Decision 16 | — |
 | `project/modules/ml.md`, `rl.md` | removed | the method must work for any project; domain checklists become the owner's own skills | Decision 17 | a domain recurs across projects: `git show v0.1.0:modules/ml.md` for the v0.1 text; the v0.2 text is in commit f5c1624 |
-| Agent's tool and model in `by:` | not adopted | conflicts with no AI attribution | Decision 24 | a model change is suspected of changing results |
+| Agent's tool and model in `by:` | not adopted | `by: agent` names a role; naming the AI product is what the no-attribution rule excludes | Decision 24 | a model change is suspected of changing results |
 | `scripts/` (install, setup, check), `skills/urutau-setup/`, `project/CLAUDE.md` | removed | tied to specific tools and out of date; an agent follows `INSTALL.md` instead | Decision 18 | `git show 8f64f1d:<path>` |
 | `PLAN.md`, `REFERENCES.md`, `references/`, `guide/index.html`, `CHANGELOG.md` | removed | v0 build history; `SCIENCE.md`, `sdd/log.md` and git tags hold what is still needed | Decision 17 | `git show v0.1.0:<path>` |
 
