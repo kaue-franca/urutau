@@ -17,10 +17,18 @@
 | Deep tabular net | dropped after a try | 3 seeds: −1.1 pp ± 0.9 vs GBM at equal budget | Try 6 | > 5× more training data |
 | 3 notebooks in `notebooks/` (e.g. `scratch_2025.ipynb`) | deleted after an audit | one-off exploration, nothing imports it, code tests unchanged | Decision 2, commit 7c1d0e4 | `git show 7c1d0e4^:notebooks/scratch_2025.ipynb` |
 
-## Why each file exists
-| Path | Why it exists | Status: core · support · one-off · legacy · ? |
-|---|---|---|
-| `data/raw/` | immutable source extracts with hashes | core |
-| `data/holdout/` | test period kept untouched for Criterion 1 | core |
-| `results/` | outputs of `make results`; regenerated, never edited | support |
-| `configs/gbm.yaml` | search space and budget of Experiment 2 | core |
+## Map
+Flow: `data/raw/` → `churn/features.py` → `churn/rule.py` (baseline) and `churn/train.py` (GBM) → `churn/evaluate.py` → `results/`.
+
+| Path | Why it exists | Reads → feeds | Status |
+|---|---|---|---|
+| `data/raw/` | immutable source extracts, hashes in `SHA256SUMS` | — → `churn/features.py` | core |
+| `data/holdout/` | test period kept untouched for Criterion 1 | — → `churn/evaluate.py` (one logged look) | core |
+| `churn/features.py` | features from events before the scoring date only | `data/raw/` → rule, train | core |
+| `churn/rule.py` | the "no login in 21 days" baseline (Experiment 1) | features → evaluate | core |
+| `churn/train.py` | GBM within the search space and budget of `configs/gbm.yaml` | features, `configs/gbm.yaml` → evaluate | core |
+| `configs/gbm.yaml` | search space and budget of Experiment 2 | — → train | core |
+| `churn/evaluate.py` | top-decile precision and the paired bootstrap of the gain | rule, train, `data/holdout/` → `results/` | core |
+| `churn/checks/leakage.py` | fails if a feature is written after the scoring date (Task 2) | features → code tests | support |
+| `results/` | outputs of `make results`; regenerated, never edited | evaluate → reports | support |
+| `notebooks/ticket_timing.ipynb` | the look at ticket timestamps behind Try 4 (added in Task 2) | `data/raw/` → nothing | one-off: delete when Task 3 closes |

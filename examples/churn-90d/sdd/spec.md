@@ -21,6 +21,8 @@ Steps:
 4. [ ] Run 5 seeds and a paired bootstrap of the gain — check: all runs in `results/experiment-2/`
 5. [ ] Fill Result and Verdict of Experiment 2 in a new commit; owner review
 Result:
+Files: added `configs/gbm.yaml` (step 1); `notebooks/ticket_timing.ipynb` is deleted at closing
+Owner's explanation: · Gaps:
 Closing: · Learned:
 
 ## Next tasks

@@ -1,5 +1,5 @@
 # Spec — {{PROJECT}}
-<!-- Read first in every session. Success criteria change only through a Decision in log.md that says whether results had been seen (rule: Fixed target). -->
+<!-- Read first in every session. Success criteria change only through a Decision in log.md that says whether results had been seen (rule: Predict, then check). -->
 Question:
 Goal type: prediction | explanation | description | build
 Scope and non-goals:
@@ -10,17 +10,19 @@ Constraints (on the solution):
 - Criterion 1: <measure> <threshold> on <cases> vs <baseline>; fails if <result>
 
 ## Current task
-<!-- Exactly ONE detailed task (rule: One task, the owner's pace). Fill the card BEFORE starting. One step at a time: expected → do → evidence → tick → commit → report.
+<!-- Exactly ONE detailed task (rule: One task, the owner's pace). Fill the card BEFORE starting. One step at a time: expected → do → evidence → tick → map → commit → report.
      If the task checks an idea that will be relied on, also commit an Experiment card in log.md before running it (rule: Tries and experiments). -->
 ### Task 1 <title> (serves Criterion 1) · branch: task-1-<slug>
-Why: <the need this task serves>
-Prediction: <observable result expected, written before any work>
+Why: <the need this task serves, in the owner's words>
+Prediction: <observable result expected, written before any work> · Owner's: <optional: the owner's own guess>
 Check: <command or observation> — fails if <result>
 Steps:
 1. [ ] <small step> — check: <how we know it worked>
 2. [ ] [parallel] <step that needs no other step's output and writes its own files> — check: <...>
 3. [ ] [parallel] <another independent step: runs at the same time as step 2> — check: <...>
 Result: <observed vs predicted, with evidence>
+Files: <added · deleted>; every added file is in the map or deleted
+Owner's explanation: <in the owner's words, a few lines: how the changed part works and why> · Gaps: <what the agent found missing or wrong; an owner's prediction that missed is a gap: walk the owner through that part>
 Closing: <done | refuted | abandoned → Dead ends> · Learned: <what goes to knowledge.md; what changes for the next tasks>
 
 ## Next tasks

@@ -10,7 +10,7 @@ Constraints: everything in files in English, replies in the owner's language; so
 - Criterion 2: every rule maps to a scientific practice and sources in `SCIENCE.md`, or is marked owner-preference. Fails if any rule has neither.
 - Criterion 3: given only the README and `INSTALL.md`, an agent with no prior context correctly states the project files and the session routine, and sets up a project. Fails on any wrong or missing item.
 - Criterion 4: after an agent installs urutau from `INSTALL.md` on a machine, a new session in each agent tool the owner uses there states the Evidence rule outside a project and the Tries and experiments rule inside one. Fails if any tool on any machine does not load it.
-- Criterion 5: the pilot meets four criteria, fixed before it starts — cold start (in a fresh session the agent states the current task, last result, open ideas and the last dead end from the files alone, fully correct in ≥ 4 of 5 sessions); cards first (≥ 90% of experiment cards committed before their results, by git history); tagged claims (100% of Known lines in `knowledge.md` carry an evidence tag); upkeep (the owner rates it acceptable in ≥ 4 of 5 sessions). Fails if any misses its threshold.
+- Criterion 5: the pilot meets five criteria, fixed before it starts — cold start (in a fresh session the agent states the current task, last result, open ideas and the last dead end from the files alone, fully correct in ≥ 4 of 5 sessions); cards first (≥ 90% of experiment cards committed before their results, by git history); tagged claims (100% of Known lines in `knowledge.md` carry an evidence tag); owner's understanding (in a fresh session, without opening files, the owner states the flow of the map and the purpose of 5 files drawn from it at random, at least 4 right, and why one Known line drawn at random is believed, in ≥ 4 of 5 sessions; approved by the owner in Decision 27); upkeep (the owner rates it acceptable in ≥ 4 of 5 sessions). Fails if any misses its threshold.
 - Criterion 6: each skill in `skills/` is self-contained (no file outside its folder), its SKILL.md is under 500 lines, and it is found and used in every agent tool the owner uses; a deck or paper it produces passes its `check.py` (no errors, no overfull boxes, no broken references, fonts embedded), traces every number to the script or query that made it, and, for an executive deck, lets the owner state the recommendation and the ask from the slide titles alone; the owner rates the output "would use without redoing" in ≥ 2 of 3 test cases. Fails if any part fails.
 
 ## Current task
@@ -28,17 +28,20 @@ Steps:
 7. [ ] Skills section in `INSTALL.md`, `VERSION` 0.4.0, README; install on the notebook and the work PC — check: a new session in each tool lists both skills · progress: `INSTALL.md`, `VERSION` and README done (Decision 22); install on both machines pending, the notebook was not connected to this session
 8. [ ] Independent review by an agent that reads only the files — check: findings answered or recorded
 Result:
+Files:
+Owner's explanation: · Gaps:
 Closing: · Learned:
 
 ## Next tasks
 - Task 17 A second example outside data work (for instance a software or writing project), to show the method fits any project (serves the Question)
-- Task 12 Procedures `audit` and `grill` as plain Markdown any agent can follow (serves the Question)
+- Task 12 Procedure `grill` as plain Markdown any agent can follow: the agent asks about the map and the evidence, the owner answers first (serves the Question); the audit is now in the session routine
 - Task 13 Newcomer test of README + `INSTALL.md` (serves Criterion 3)
 - Task 14 Field tests: the owner's master's thesis repo, a repo with code, install on the work PC by an agent (serves Criterion 4)
-- Task 7 Pilot with the four criteria fixed before it starts; the master's thesis repo is a candidate (serves Criterion 5)
+- Task 7 Pilot with the five criteria fixed before it starts; the master's thesis repo is a candidate (serves Criterion 5)
 - Task 8 Second consolidation, tag `v1.0` (serves all)
 
 ## Done
+- Task 20 Understanding as a deliverable, seven rules, shorter reports — v0.6.0; the owner's explanation at closing was not given (see Open questions) — Decisions 24–28 (built in parallel with Tasks 18–19 and renumbered at the merge; its branch `task-18-understanding` and commit messages keep the old number)
 - Task 19 `[parallel]` steps and tasks run by sub-agents at the same time, in the rule "One task, the owner's pace" and the session routine; VERSION 0.5.0 — Decision 23 (done at the owner's request while Task 18 stays current)
 - Task 16 Domain-neutral wording: rules and skeletons speak of cases, measures, inputs and effort instead of data splits, seeds, metrics and the holdout; the project section's commands and inputs are placeholders, not Python tools — Decision 19
 - Task 15 Clear communication and fewer codes, independent of the agent tool — commits on branch task-15-clear-communication; Decisions 16–18
@@ -51,3 +54,4 @@ Closing: · Learned:
 - Context files did not clearly improve coding-task success in one study (S31); does urutau's file change agent behaviour enough to matter? Only the pilot will tell.
 - S31's introduction reports a 7% developer-vs-generated gap that its results (+2.4% vs −2%) do not show — seen in: the Phase 1 comparison (`references/comparison.md`, tag v0.1.0).
 - With the project inside the session scratchpad (`/tmp/claude-1000/…`), Claude Code loaded no project CLAUDE.md at all — seen in: EXPL-001 in log.md.
+- Will the owner write the explanation when a task closes? At the first closing (Task 20) the owner could not yet state what the new rule asks, was walked through it, and closed without it — the pilot's understanding and upkeep criteria will show whether this repeats.

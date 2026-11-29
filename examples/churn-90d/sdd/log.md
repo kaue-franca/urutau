@@ -29,11 +29,12 @@ Reviewed by: owner, 2026-10-12
 Question: does a GBM on pre-scoring-date features beat the rule in top-decile precision?
 Rival explanations: our idea: gain ≥ 5 pp | a smaller gain, 0–5 pp | no gain | boring ones: leakage via ticket or billing timestamps
 Fails if: "gain ≥ 5 pp" fails if the estimated gain is < 5 pp or its 95% CI includes 0; "no gain" fails if the CI excludes 0
-Plan: train 2024-01→2025-12, holdout 2026-04→06 (never opened) · already seen: validation 2026-01→03 in Tries 5 and 6 · baseline reproduced: Experiment 1 · 5 seeds · 60 random-search trials for the GBM, the rule has no parameters · paired bootstrap of the gain · smallest effect that matters: 5 pp (cost break-even); ship only if the gain is ≥ 5 pp and Criterion 2 is met
+Owner's prediction: a gain, but smaller than on validation, about 3–5 pp
+Plan: train 2024-01→2025-12, holdout 2026-04→06 (never opened) · already seen: validation 2026-01→03 in Tries 5 and 6 · baseline reproduced: Experiment 1 · 5 seeds · 60 random-search trials for the GBM, the rule has no parameters · paired bootstrap of the gain · complexity added: `churn/train.py`, `configs/gbm.yaml` and one library, against the rule's few lines · smallest effect that matters: 5 pp (cost break-even, upkeep of the model included); ship only if the gain is ≥ 5 pp and Criterion 2 is met
 Card committed at: 4e1c9a2
 Result:
 Verdict:
 Reviewed by:
 
 ## Decision 2 · 2026-10-21 · by: owner · Delete one-off notebooks found in an audit
-Context: an audit mapped 14 files; 3 notebooks had no importer, no code test and a "scratch" commit message · Options: keep · archive · delete · Decision: delete the 3 notebooks; code tests and `make results` outputs identical before and after (commit 7c1d0e4) · Results seen: n/a · Consequences: (+) smaller repo, every file has a why; (−) recoverable only via git · Supersedes: —
+Context: an audit found 3 notebooks outside the map, with no importer, no code test and a "scratch" commit message · Options: keep · archive · delete · Decision: delete the 3 notebooks; code tests and `make results` outputs identical before and after (commit 7c1d0e4) · Results seen: n/a · Consequences: (+) smaller repo, every file has a why; (−) recoverable only via git · Supersedes: —
