@@ -14,6 +14,21 @@ Constraints: everything in files in English, replies in the owner's language; so
 - Criterion 6: each skill in `skills/` is self-contained (no file outside its folder), its SKILL.md is under 500 lines, and it is found and used in every agent tool the owner uses; a deck or paper it produces passes its `check.py` (no errors, no overfull boxes, no broken references, fonts embedded), traces every number to the script or query that made it, and, for an executive deck, lets the owner state the recommendation and the ask from the slide titles alone; the owner rates the output "would use without redoing" in ≥ 2 of 3 test cases. Fails if any part fails.
 
 ## Current task
+### Task 21 One job per record file, no excess (serves the Question) · branch: task-21-lean-records
+Why: `knowledge.md` grows without limit because superseded lines are struck through and kept, which makes it a second log; open questions are split between `spec.md` and `knowledge.md`. The owner asked to remove the redundancy and give each file one job.
+Pace for this task: task (owner's request; push and merge to `master` afterwards).
+Prediction: `spec.md` = what we want and are doing; `knowledge.md` = what we believe now, about one screen per section; `log.md` = what happened, the only append-only file. This repo's `knowledge.md` and `spec.md` get shorter with no fact lost (each moved or deleted line listed in the Decision); the method's word count changes by less than 5%.
+Check: `wc` before and after; every removed line has a destination or a reason in the Decision — fails if a fact is lost or a file still holds another file's job.
+Steps:
+1. [x] Task card
+2. [ ] Method (files, audit), skeletons, README, SCIENCE — check: one job per file stated once
+3. [ ] Example in the new shape — check: no struck-through line, no question in two files
+4. [ ] This repo's records, VERSION 0.7.0, Decision — check: `wc` before/after, destination of each moved line
+Result:
+Files:
+Owner's explanation: · Gaps:
+Closing:
+
 ### Task 18 Presentation and paper skills (serves Criterion 6) · branch: task-18-presentation-skills
 Why: the owner wants to build executive and academic presentations and papers in LaTeX with an agent, following sourced good practice (data storytelling; paper and talk structure), from the same repo as the method.
 Prediction: two self-contained skills, `exec-deck` and `academic-writing`, each with a SKILL.md under 500 lines, pass Criterion 6 on the test cases of steps 5 and 6.
