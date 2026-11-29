@@ -13,17 +13,17 @@
 - Jargon makes text harder to process and definitions do not fully undo it; made-up acronyms are rarely shared vocabulary [source: S59, S60] — 2026-11-22
 - Restating the task before acting (read-back, receiver's summary) reduced errors in clinical studies, none randomized [source: S64, S65] — 2026-11-22
 - Users over-trust confident AI answers, more so when they are long; first-person uncertainty reduces over-reliance [source: S56, S58] — 2026-11-22
-- In ML systems, debt hides at system level (entanglement, correction cascades, undeclared consumers, data dependencies, pipeline jungles, dead experimental codepaths, configuration) where code-level practice misses it; an experience report with no measurement [source: S70] — 2026-11-29
-- Storey proposes three interacting debts — technical (code), cognitive (people), intent (artifacts) — argues AI speeds up the last two, and names unexpected results as a sign of cognitive debt; a position paper that tests no remedy [source: S71] — 2026-11-29
+- In ML systems, debt hides at system level (entanglement, correction cascades, undeclared consumers, data dependencies, pipeline jungles, dead experimental codepaths, configuration) where code-level practice misses it; an experience report with no measurement [source: S71] — 2026-11-29
+- Storey proposes three interacting debts — technical (code), cognitive (people), intent (artifacts) — argues AI speeds up the last two, and names unexpected results as a sign of cognitive debt; a position paper that tests no remedy [source: S72] — 2026-11-29
 
 ## Assumed
 - A short, hand-written instruction file loaded in every session changes agent behaviour enough to matter for this method — would be checked by: the pilot (Criterion 5)
 - Codex loads `~/.codex/AGENTS.md` (masked by `AGENTS.override.md`) — would be checked by: a Codex session on this notebook
 - Devin CLI loads `~/.config/devin/AGENTS.md` as global rules (docs also name `~/.devin/global_rules.md`) — would be checked by: Criterion 4 on the work PC
-- ~~The report shape (understood → result → how I know → next) helps the owner more than free-form replies~~ → replaced by the shorter shape below (Decision 23)
+- ~~The report shape (understood → result → how I know → next) helps the owner more than free-form replies~~ → replaced by the shorter shape below (Decision 26)
 - Short reports (understood → result with inline sources → files → next, about ten lines) are easier to follow than the v0.4 draft's three-part shape without losing evidence — would be checked by: the owner's rating in the pilot (upkeep criterion)
 - The map, the owner's explanation at task close and the owner's prediction keep the owner's understanding current at a cost the owner accepts — would be checked by: the pilot (understanding and upkeep criteria)
-- Producing an explanation builds understanding better than reading one (S75, S76, not yet read) — would be checked by: reading them; the pilot
+- Producing an explanation builds understanding better than reading one (S76, S77, not yet read) — would be checked by: reading them; the pilot
 - Agents tend to patch symptoms and to add rather than remove — would be checked by: counting second patches on one spot and files added vs deleted per task in the pilot
 
 ## Dead ends
@@ -34,7 +34,7 @@
 | v0.1 split rules G1–G6 / R1–R15 | superseded | the two lists restated each other (~80 lines of overlap) | DEC-013 | — |
 | Rule numbers U1–U9 and coined codes (SC, TEST, TRY, H0/H1, M, L, E) | replaced by names | the owner could not follow replies full of codes | Decision 16 | — |
 | `project/modules/ml.md`, `rl.md` | removed | the method must work for any project; domain checklists become the owner's own skills | Decision 17 | a domain recurs across projects: `git show v0.1.0:modules/ml.md` for the v0.1 text; the v0.2 text is in commit f5c1624 |
-| Agent's tool and model in `by:` | not adopted | conflicts with no AI attribution | Decision 21 | a model change is suspected of changing results |
+| Agent's tool and model in `by:` | not adopted | conflicts with no AI attribution | Decision 24 | a model change is suspected of changing results |
 | `scripts/` (install, setup, check), `skills/urutau-setup/`, `project/CLAUDE.md` | removed | tied to specific tools and out of date; an agent follows `INSTALL.md` instead | Decision 18 | `git show 8f64f1d:<path>` |
 | `PLAN.md`, `REFERENCES.md`, `references/`, `guide/index.html`, `CHANGELOG.md` | removed | v0 build history; `SCIENCE.md`, `sdd/log.md` and git tags hold what is still needed | Decision 17 | `git show v0.1.0:<path>` |
 
