@@ -183,3 +183,10 @@ Rules: Evidence — which run a number comes from, a changed number is a possibl
 Results seen: n/a (no test of the effect of the new wording). Size: method 1,555 → 1,886 words, counted as in Decision 31 (the card's 1,536 came from another locale of `wc`); predicted at most 1,700: missed, 11,775 bytes with the example's project section (limit 14,336); global 19 lines; 7 rules.
 Consequences: (+) the most measured harm found, following an outdated text, is now covered; the method has a dated way to change; (−) longer text; most new sources are preprints read in part; no independent review yet. Not built: the hooks and the skills of the guide (Tasks 25 and 26).
 Supersedes: "never one after another" in Decision 23; the `Files:` line of Decision 24.
+
+## Delivery 1 · 2026-12-30 · by: agent · v0.9.0 on the branch `claude/keen-cerf-kkx8lc`, for the owner to review (Task 23)
+Changed: rules, record formats, session routine, sources and the review routine (Decision 32) · added `EVOLVE.md` · nothing deleted
+Checked: limits, same rule text in both rule files, every cited source exists, no tool or skill named in the method, no HTML in the repo, log only appended, at e1a6240; every number in the rows S46, S47 and S78–S103 found in the text of its source
+Not checked: the effect of the new wording on an agent (Task 24); S104–S106, read by a sub-agent, were not compared again with their pages; most new papers read in part (Depth in `SCIENCE.md`)
+Needs you: approve the wording, above all the parallel-work condition, and answer the questions in `spec.md`; nothing is merged and no project was updated
+Review: none yet
