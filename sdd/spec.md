@@ -1,7 +1,7 @@
 # Spec — urutau
 Question: Can a short, hand-written method, independent of the agent tool, based on the scientific method make work with AI agents on any of the owner's projects traceable, resistant to self-deception and clear to read, at an upkeep cost the owner accepts, in every tool the owner uses?
 Goal type: build
-Scope and non-goals: global and project `AGENTS.md` text, project skeletons and example, `INSTALL.md` for the agent that installs it, README, SCIENCE.md; an optional `skills/` catalog in the open Agent Skills format (SKILL.md), outside the method, starting with presentation and paper skills (Decision 21) · no domain-specific modules inside the method: `global/` and `project/` never name a skill; no install scripts or tool-specific setup (an agent installs it from `INSTALL.md`); not a tool that generates code from the spec; no copy of other spec-driven tools (Spec Kit, Kiro); no Windows/macOS; no proxy/mirror auto-config.
+Scope and non-goals: global and project `AGENTS.md` text, project skeletons and example, `INSTALL.md` for the agent that installs it, `EVOLVE.md` for whoever reviews the method, README, SCIENCE.md; an optional `skills/` catalog in the open Agent Skills format (SKILL.md), outside the method, starting with presentation and paper skills (Decision 21) · no domain-specific modules inside the method: `global/` and `project/` never name a skill; no install scripts or tool-specific setup (an agent installs it from `INSTALL.md`); not a tool that generates code from the spec; no copy of other spec-driven tools (Spec Kit, Kiro); no Windows/macOS; no proxy/mirror auto-config.
 Constraints: everything in files in English, replies in the owner's language; sources paraphrased and linked; Linux with Python ≥ 3.11 on both machines (Ubuntu personal, Red Hat at work); works in any agent tool that reads `AGENTS.md`; no AI attribution anywhere.
 
 ## Success criteria
@@ -20,11 +20,12 @@ Prediction: the gaps close inside the limits: 7 rules, global file ≤ 20 lines,
 Check: a script over the files (limits, rule text identical in both files, every source number cited exists, no tool or skill named in `global/`, `project/`, `INSTALL.md`, no HTML in the repo) and each number added to `SCIENCE.md` compared with the text of its source — fails if any part fails.
 Steps:
 1. [x] Search and read sources; check the known ones for new versions — check: each source has a URL, a version and a reading depth in `SCIENCE.md` (step 4)
-2. [ ] Rules, records and routine in `global/` and `project/` — check: the script above
-3. [ ] `EVOLVE.md`, the review routine, with the pointer in `AGENTS.md` — check: names a trigger, a protocol fixed before the search, the outcomes and who approves
-4. [ ] `SCIENCE.md`: new and updated sources, this review as the first row of its Reviews table — check: numbers against the source texts
-5. [ ] `INSTALL.md`, `README.md`, example, `VERSION`, Decision 32, `knowledge.md` — check: the script again
-Result:
+2. [x] Rules, records and routine in `global/` and `project/` — check: the script above
+3. [x] `EVOLVE.md`, the review routine, with the pointer in `AGENTS.md` — check: names a trigger, a protocol fixed before the search, the outcomes and who approves
+4. [x] `SCIENCE.md`: new and updated sources, this review as the first row of its Reviews table — check: numbers against the source texts
+5. [x] `INSTALL.md`, `README.md`, example, `VERSION`, Decision 32, `knowledge.md` — check: the script again
+6. [ ] The owner reads the change, answers the questions below and approves the wording — check: approval quoted in `sdd/log.md`
+Result: 7 rules, global file 19 lines, 11,775 bytes with the example's project section (limit 14,336), every check of the script passes, and it fails on two planted errors. Prediction missed on size: 1,886 words against at most 1,700 (1,555 before, same counter; the 1,536 in the prediction came from another one). Predicted contradiction found: parallel work "never one after another" (S90, S91). Not checked: whether the new wording changes what an agent does; no independent review.
 Owner's explanation: · Differences:
 Closing: · Learned:
 
@@ -47,6 +48,9 @@ Owner's explanation: · Differences:
 Closing: · Learned:
 
 ## Next tasks
+- Task 24 Compare the v0.8.0 and v0.9.0 texts on the same small tasks in fresh sessions (serves the Question)
+- Task 25 Skills named in the owner's guide: `challenge`, `audit`, `papers`, `visual` (serves Criterion 6)
+- Task 26 Hooks named in the owner's guide, outside the method because each depends on one tool (serves the Question)
 - Task 17 A second example outside data work (for instance a software or writing project), to show the method fits any project (serves the Question)
 - Task 12 Procedure `grill` as plain Markdown any agent can follow: the agent asks about the map and the evidence, the owner answers first (serves the Question); the audit is now in the session routine
 - Task 13 Newcomer test of README + `INSTALL.md` (serves Criterion 3)
@@ -66,4 +70,6 @@ Closing: · Learned:
 - Tasks 0–6 Phases 0–6 — v0 delivered 2026-10-26 (Decision 5)
 
 ## Questions for the owner
-<!-- None pending. -->
+- Parallel work: you had asked for "never one after another"; newer measurements say short pieces cost more and finish later that way, so v0.9.0 runs in parallel only what is long enough. Keep it? (Task 23, Decision 32)
+- In your own words, what is urutau for and how do its parts connect? (goes to What I understand in `knowledge.md`; also closes Task 23)
+- Is a review every three months right, and should it be scheduled? (`EVOLVE.md`)

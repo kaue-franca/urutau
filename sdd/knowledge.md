@@ -1,9 +1,17 @@
 # Knowledge — urutau
 <!-- Source numbers (S31 …) point to the Sources table in SCIENCE.md. Old log IDs (EXPL-001, DEC-013) are kept as written in log.md. -->
 
+## What I understand
+<!-- The owner's own words; the agent asks and compares, never writes it. Not written yet (2026-12-30): the question is in `spec.md`. -->
+
 ## Known
+- An outdated instruction file is worse than none: agents followed it against the code in 90.1% of choices, and one sentence giving the code precedence turned that into 91.4% for the code [source: S78, S79] — 2026-12-30
+- Parallel sub-agents cost 1.4–3.3 times the tokens and rarely finish first; the gain is on large tasks, not on short ones [source: S90, S91] — 2026-12-30
+- An agent's review finds only part of the errors (F1 under 30% on planted errors), and repeating it in the same session does not help [source: S88] — 2026-12-30
+- With AI help people learned less of a new library (quiz −15.4%, 52 people, randomized), unless they asked for explanations (small groups) [source: S85] — 2026-12-30
+- The "7%" in S31's introduction is relative (61.95 vs 57.77, 4.2 points), so it agrees with its results section [checked: computed from Table 5 of v3, 2026-12-30] — 2026-12-30
 - Context files did not significantly improve coding-task success; developer-written files +2.4% (not significant), cost up to +19% [source: S31] — 2026-10-26
-- Instruction-following drops with instruction count; early instructions are favoured; failures are mostly silent omissions [source: S33] — 2026-10-26
+- Instruction-following drops with instruction count; early instructions are favoured; failures are mostly silent omissions [source: S33]; with a single simple instruction, file size and position made no detectable difference [source: S93] — 2026-12-30
 - Claude Code strips block-level HTML comments from CLAUDE.md before injecting it [source: S29] — 2026-10-26
 - Codex and Devin document no `@` import syntax; their AGENTS.md must be self-contained [source: S30, S54] — 2026-11-22
 - Claude Code loads `@` imports from `~/.claude/CLAUDE.md` without a prompt, and nested project imports (`CLAUDE.md` → `@AGENTS.md` → `@<file>`) [checked: fresh-HOME test 2026-10-26; EXPL-001 in log.md] — 2026-11-22
@@ -20,6 +28,8 @@
 - In Beamer, `\item <text>` is read as an overlay specification and the item is never shown [checked: rendered pages of the deck template, 2026-11-23] — 2026-11-23
 
 ## Open
+- The wording of v0.9.0 changes what an agent does on the owner's work (outdated text, checks that can fail, scope, review) — would be checked by: the same small tasks in fresh sessions with the old and the new text
+- Written specs may not reduce defects (S109, title only, not read), which would weaken the case for the task card — would be checked by: reading it
 - A short, hand-written instruction file loaded in every session changes agent behaviour enough to matter for this method — would be checked by: the pilot (Criterion 5)
 - Codex loads `~/.codex/AGENTS.md` (masked by `AGENTS.override.md`) — would be checked by: a Codex session on this notebook
 - Devin CLI loads `~/.config/devin/AGENTS.md` as global rules (docs also name `~/.devin/global_rules.md`) — would be checked by: Criterion 4 on the work PC
@@ -27,7 +37,6 @@
 - The map, the owner's explanation at task close and the owner's prediction keep the owner's understanding current at a cost the owner accepts — would be checked by: the pilot (understanding and upkeep criteria); at the first closing (Task 20) an open request got "I don't know", while one question at a time, later the same day, got answers whose differences could be settled (n = 1)
 - Producing an explanation builds understanding better than reading one (S76, S77, not yet read) — would be checked by: reading them; the pilot
 - Agents tend to patch symptoms and to add rather than remove — would be checked by: counting second patches on one spot and files added vs deleted per task in the pilot
-- S31's introduction reports a 7% developer-vs-generated gap that its results (+2.4% vs −2%) do not show, unexplained (seen in: the Phase 1 comparison, tag v0.1.0) — would be checked by: a later version of S31 or the authors
 - With the project inside the session scratchpad (`/tmp/claude-1000/…`), Claude Code loaded no project CLAUDE.md at all, unexplained (seen in: EXPL-001 in log.md) — would be checked by: the same test with the project outside `/tmp`
 - Moloch 2.x (TeX Live 2025 or later) no longer has the title-page Overfull — would be checked by: building the templates on the owner's notebook
 
@@ -44,7 +53,7 @@
 | `PLAN.md`, `REFERENCES.md`, `references/`, `guide/index.html`, `CHANGELOG.md` | removed | v0 build history; `SCIENCE.md`, `sdd/log.md` and git tags hold what is still needed | Decision 17 | `git show v0.1.0:<path>` |
 
 ## Map
-Flow: sources in `SCIENCE.md` → the rules in `project/method.md` → the same rules minus the experiment rule in `global/AGENTS.md`; `INSTALL.md` links `global/` on a machine and copies `project/` into a project; `examples/` shows a filled project; `sdd/` records this repo's own work.
+Flow: sources in `SCIENCE.md` → the rules in `project/method.md` → the same rules minus the experiment rule in `global/AGENTS.md`; `EVOLVE.md` brings new evidence back into `SCIENCE.md` and the rules; `INSTALL.md` links `global/` on a machine and copies `project/` into a project; `examples/` shows a filled project; `sdd/` records this repo's own work.
 
 | Path | Why it exists | Reads → feeds | Status |
 |---|---|---|---|
@@ -53,6 +62,7 @@ Flow: sources in `SCIENCE.md` → the rules in `project/method.md` → the same 
 | `global/AGENTS.md` | rules for every session on a machine | the rules in `method.md` → each tool's user-level instruction file | core |
 | `INSTALL.md` | install, setup, update and removal steps for any agent | `global/`, `project/`, `VERSION` → a machine or a project | core |
 | `SCIENCE.md` | why each rule exists and its sources (Criterion 2) | sources → the rules | core |
+| `EVOLVE.md` | how the method is reviewed: when, known sources, new ones, how a finding becomes a change | `SCIENCE.md`, `sdd/`, `urutau:` lines of projects → `SCIENCE.md`, the rules | core |
 | `sdd/` | this repo's own records | → every session here | core |
 | `skills/` | optional catalog of self-contained skills outside the method; each skill keeps its own sources (Decision 21, Criterion 6) | — → each tool's skills folder (via `INSTALL.md`) | support |
 | `examples/churn-90d/` | a filled project to learn the format from | the skeletons → readers | support |

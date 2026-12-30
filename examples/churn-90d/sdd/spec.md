@@ -12,6 +12,7 @@ Constraints (on the solution): features available at scoring time only; scored w
 ## Current task
 ### Task 3 Gradient-boosted trees (GBM) vs rule on the holdout (serves Criteria 1 and 2) · branch: task-3-gbm-vs-rule
 Why: Criterion 1 needs one honest comparison on data nobody has tuned on.
+Scope: may change `configs/gbm.yaml`, `results/experiment-2/` and the records · out of scope: `churn/features.py` (settled in Task 2) and `data/`
 Prediction: the 5–8 pp validation gain (Try 5) holds on the holdout, 95% CI above 0 (Experiment 2).
 Check: Experiment 2's result against the prediction — fails if the gain is < 5 pp or its 95% CI includes 0; the card must be committed before the run (`git log`)
 Steps:
@@ -21,7 +22,6 @@ Steps:
 4. [ ] Run 5 seeds and a paired bootstrap of the gain — check: all runs in `results/experiment-2/`
 5. [ ] Fill Result and Verdict of Experiment 2 in a new commit; owner review
 Result:
-Files: added `configs/gbm.yaml` (step 1); `notebooks/ticket_timing.ipynb` is deleted at closing
 Owner's explanation: · Differences:
 Closing: · Learned:
 

@@ -1,4 +1,4 @@
-<!-- urutau:begin v0.8.0 -->
+<!-- urutau:begin v0.9.0 -->
 (The setup copies the urutau method here; not shown in this example.)
 <!-- urutau:end -->
 

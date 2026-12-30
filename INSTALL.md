@@ -19,11 +19,15 @@ The folders in `skills/` are self-contained skills in the open SKILL.md format; 
 3. If the tool in use reads another file name instead of `AGENTS.md`, add that file with only a pointer to `AGENTS.md` (an import if the tool supports it).
 4. Copy `project/sdd/` to `sdd/`, replacing `{{PROJECT}}`; never overwrite an existing file. If the project keeps its own records elsewhere, propose to the owner how to move them into the three files.
 5. Python projects: set up with uv (`uv init`, `uv add`); if `pyproject.toml` exists, only `uv sync`; put the uv commands in the project section's Commands and "uv only; never `pip install`" in its Constraints.
-6. With the owner: the question and success criteria in `sdd/spec.md`, Task 1 in detail, later tasks one line each; the map in `sdd/knowledge.md`, drafted from the tree, with each purpose confirmed by the owner and unknown ones marked `?` for the first audit. Record the setup choices as Decision 1 in `sdd/log.md`.
+6. With the owner: the question and success criteria in `sdd/spec.md`, Task 1 in detail, later tasks one line each; the map in `sdd/knowledge.md`, drafted from the tree, with each purpose confirmed by the owner and unknown ones marked `?` for the first audit; What I understand in the owner's own words (ask, do not draft it). Record the setup choices as Decision 1 in `sdd/log.md`.
 7. Commit on the branch. Merge only when the owner asks.
 
 ## In a project: update
-Replace only the text between the urutau markers with the current `project/method.md` and version, show the owner the difference, and record a Decision in the project's `sdd/log.md`. If the skeletons in `project/sdd/` changed, propose converting `spec.md` and `knowledge.md` to the new format without dropping any content; `log.md` stays as written, and new fields apply to new entries only.
+1. Compare the version in the project's urutau marker with `VERSION`. Read in this repo's `sdd/log.md` the Decisions that changed the version since then, and tell the owner in a few lines what will be different in daily work.
+2. Replace only the text between the urutau markers with the current `project/method.md` and version, and show the owner the difference.
+3. If the skeletons in `project/sdd/` changed, propose converting `spec.md` and `knowledge.md` to the new format without dropping any content; `log.md` stays as written, and new fields and new kinds of entry apply from now on only.
+4. If the project's `knowledge.md` has Open lines starting with `urutau:`, show them to the owner: they are input for the next review of the method (`EVOLVE.md` in this repo).
+5. Record a Decision in the project's `sdd/log.md`.
 
 ## Remove
 Undo step 2 of the machine install (the import, link or marked block) and remove the skill links or copies. In a project, remove the marked block from `AGENTS.md`; the `sdd/` records stay unless the owner asks otherwise.

@@ -38,3 +38,10 @@ Reviewed by:
 
 ## Decision 2 · 2026-10-21 · by: owner · Delete one-off notebooks found in an audit
 Context: an audit found 3 notebooks outside the map, with no importer, no code test and a "scratch" commit message · Options: keep · archive · delete · Decision: delete the 3 notebooks; code tests and `make results` outputs identical before and after (commit 7c1d0e4) · Results seen: n/a · Consequences: (+) smaller repo, every file has a why; (−) recoverable only via git · Supersedes: —
+
+## Delivery 1 · 2026-10-22 · by: agent · One-page summary of the current rule, for the retention team (Tasks 1 and 2)
+Changed: the team gets the rule's precision with its uncertainty and period · added `results/rule_summary.md` · nothing deleted
+Checked: `uv run python -m churn.evaluate --model rule` → 0.212 ± 0.011, the same as Experiment 1, at 2d6f3b8; code tests pass at the same commit
+Not checked: precision month by month, so the unexplained December 2025 drop may hide a weaker month
+Needs you: approve sending it to the team
+Review: an agent with no prior context found the period missing from the title; fixed before 2d6f3b8
