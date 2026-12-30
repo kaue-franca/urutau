@@ -1,11 +1,14 @@
 # Knowledge — {{PROJECT}}
 <!-- What we believe now, kept apart from what we only assume (rule: Evidence). Every Known line carries [checked: <commit | Experiment n | Try n | output>] or [source: <reference>]. A line that no longer holds is replaced or deleted: the log keeps what changed it, git keeps the old text. Each section stays near 30 lines: merge or delete before adding. -->
 
+## What I understand
+<!-- The owner's own words, a few lines: what the work is for, how its parts connect, what the owner is unsure of. The agent asks, compares with the map and the work, and settles each difference; it never writes or rewrites this section (rule: Shared understanding). -->
+
 ## Known
 <!-- - <claim> [checked: Experiment 1] — <date> -->
 
 ## Open
-<!-- Assumed, or seen but not explained yet. - <assumption | observation (seen in: Try n)> — would be checked by: <experiment or observation> -->
+<!-- Assumed, or seen but not explained yet. - <assumption | observation (seen in: Try n)> — would be checked by: <experiment or observation>. Lines starting with `urutau:` record where the method got in the way or missed an error. -->
 
 ## Dead ends
 <!-- Refuted or abandoned ideas and tasks, and deleted code (rule: Tries and experiments). -->
