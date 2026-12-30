@@ -13,6 +13,21 @@ Constraints: everything in files in English, replies in the owner's language; so
 - Criterion 6: each skill in `skills/` is self-contained (no file outside its folder), its SKILL.md is under 500 lines, and it is found and used in every agent tool the owner uses; a deck or paper it produces passes its `check.py` (no errors, no overfull boxes, no broken references, fonts embedded), traces every number to the script or query that made it, and, for an executive deck, lets the owner state the recommendation and the ask from the slide titles alone; the owner rates the output "would use without redoing" in ≥ 2 of 3 test cases. Fails if any part fails.
 
 ## Current task
+<!-- Two cards: the owner asked for Task 23 on 2026-12-30 while Task 18 waits for its tests. -->
+### Task 23 Method update from the owner's guide and new sources, plus a review routine (serves Criteria 1 and 2) · branch: claude/keen-cerf-kkx8lc (fixed by the session)
+Why: the owner asked to update the method from their guide (kept outside the repo) and from current best practice found online, and to make the method keep evolving: a routine that looks for new relevant references and updates the known ones.
+Prediction: the gaps close inside the limits: 7 rules, global file ≤ 20 lines, method + filled project section < 14 KiB, method ≤ 1,700 words (now 1,536); at least one current rule turns out to be contradicted by newer evidence.
+Check: a script over the files (limits, rule text identical in both files, every source number cited exists, no tool or skill named in `global/`, `project/`, `INSTALL.md`, no HTML in the repo) and each number added to `SCIENCE.md` compared with the text of its source — fails if any part fails.
+Steps:
+1. [x] Search and read sources; check the known ones for new versions — check: each source has a URL, a version and a reading depth in `SCIENCE.md` (step 4)
+2. [ ] Rules, records and routine in `global/` and `project/` — check: the script above
+3. [ ] `EVOLVE.md`, the review routine, with the pointer in `AGENTS.md` — check: names a trigger, a protocol fixed before the search, the outcomes and who approves
+4. [ ] `SCIENCE.md`: new and updated sources, this review as the first row of its Reviews table — check: numbers against the source texts
+5. [ ] `INSTALL.md`, `README.md`, example, `VERSION`, Decision 32, `knowledge.md` — check: the script again
+Result:
+Owner's explanation: · Differences:
+Closing: · Learned:
+
 ### Task 18 Presentation and paper skills (serves Criterion 6) · branch: task-18-presentation-skills
 Why: the owner wants to build executive and academic presentations and papers in LaTeX with an agent, following sourced good practice (data storytelling; paper and talk structure), from the same repo as the method.
 Prediction: two self-contained skills, `exec-deck` and `academic-writing`, each with a SKILL.md under 500 lines, pass Criterion 6 on the test cases of steps 5 and 6.
