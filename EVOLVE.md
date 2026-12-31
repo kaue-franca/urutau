@@ -33,6 +33,6 @@ A candidate states the failure it closes and where it was seen, the evidence and
 ## 5. Check and close
 1. Where a cheap test exists, compare the old and the new text on the same small tasks in fresh sessions; otherwise mark the change as untested.
 2. Have the changes and the new source rows reviewed by an agent with no prior context.
-3. With the owner's approval of each candidate, change the rule in both files that hold it, `SCIENCE.md`, `VERSION` and `sdd/log.md` (a Decision) on the same branch.
+3. With the owner's approval of each candidate, change the rule in both files that hold it, the picture in `assets/` if a rule name, a session step or a record changed, `SCIENCE.md`, `VERSION` and `sdd/log.md` (a Decision) on the same branch.
 4. Add the review to the Reviews table in `SCIENCE.md`: what was asked, searched, updated, changed, not adopted and why, not reached. Set the next date, even when nothing changed.
 5. Projects receive the change through the update steps in `INSTALL.md`.

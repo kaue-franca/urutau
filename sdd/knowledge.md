@@ -51,7 +51,7 @@
 | `PLAN.md`, `REFERENCES.md`, `references/`, `guide/index.html`, `CHANGELOG.md` | removed | v0 build history; `SCIENCE.md`, `sdd/log.md` and git tags hold what is still needed | Decision 17 | `git show v0.1.0:<path>` |
 
 ## Map
-Flow: sources in `SCIENCE.md` → the rules in `project/method.md` → the same rules minus the experiment rule in `global/AGENTS.md`; `EVOLVE.md` brings new evidence back into `SCIENCE.md` and the rules; `INSTALL.md` links `global/` on a machine and copies `project/` into a project; `examples/` shows a filled project; `sdd/` records this repo's own work.
+Flow (picture: `assets/method-graph.svg`): sources in `SCIENCE.md` → the rules in `project/method.md` → the same rules minus the experiment rule in `global/AGENTS.md`; `EVOLVE.md` brings new evidence back into `SCIENCE.md` and the rules; `INSTALL.md` links `global/` on a machine and copies `project/` into a project; `examples/` shows a filled project; `sdd/` records this repo's own work.
 
 | Path | Why it exists | Reads → feeds | Status |
 |---|---|---|---|
@@ -64,6 +64,7 @@ Flow: sources in `SCIENCE.md` → the rules in `project/method.md` → the same 
 | `sdd/` | this repo's own records | → every session here | core |
 | `skills/` | optional catalog of self-contained skills outside the method; each skill keeps its own sources (Decision 21, Criterion 6) | — → each tool's skills folder (via `INSTALL.md`) | support |
 | `examples/churn-90d/` | a filled project to learn the format from | the skeletons → readers | support |
+| `assets/method-graph.svg` | the whole method in one picture; changes with a rule name, a session step, a record or the review | `method.md`, `EVOLVE.md` → `README.md` | support |
 | `README.md` | entry point for people | → readers | support |
 | `AGENTS.md`, `CLAUDE.md` | instructions for developing this repo; one-line pointer for the tool used here (`INSTALL.md` setup step 3) | → agents working here | support |
 | `VERSION` | version stamped into installs | → `INSTALL.md`, the method and global headers | support |

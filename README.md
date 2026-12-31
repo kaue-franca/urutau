@@ -3,6 +3,13 @@ A short method for working with AI agents on any project, based on the scientifi
 
 The method is plain Markdown read through `AGENTS.md`. To install or set it up, ask an agent to follow `INSTALL.md` from this repository.
 
+## How it works
+![The urutau method as three nested loops: each step is predicted, done, checked, reported and approved by the owner; each task starts from the records and writes back to them; the method itself is reviewed against new evidence, and the owner approves every change to the rules.](assets/method-graph.svg)
+
+1. **Each step** (green): predict, do, check, report; at the default pace, the next step waits for the owner's yes.
+2. **Each task** (blue): start from the records, repeat the steps, show the owner what changed, write down what was kept. The next session starts from there.
+3. **The method itself** (orange): new references and problems seen in projects feed a review, which proposes changes to the rules.
+
 ## What is here
 | Path | What it is |
 |---|---|
@@ -12,6 +19,7 @@ The method is plain Markdown read through `AGENTS.md`. To install or set it up, 
 | `EVOLVE.md` | How the method keeps up with best practice: when to review it, how to update the known sources and look for new ones, and how a finding becomes a change the owner approves. |
 | `examples/churn-90d/` | A filled, fictional project to learn the format from. |
 | `SCIENCE.md` | Why each rule exists, the sources behind it, the date of the next review and what past reviews found. |
+| `assets/` | The picture above. |
 | `skills/` | Optional skills outside the method, in the open SKILL.md format: `exec-deck` (executive decks with data storytelling) and `academic-writing` (papers and academic talks), both in LaTeX, with templates in each skill's `assets/`. Install them by asking an agent to follow `INSTALL.md`. |
 | `sdd/` | This repository's own records: urutau is built with its own method. |
 

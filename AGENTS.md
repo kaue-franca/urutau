@@ -12,4 +12,4 @@ Purpose: build and version urutau, a short method for working with AI agents on 
 - A change to `global/`, `project/` or `INSTALL.md` bumps `VERSION` and gets a Decision in `sdd/log.md`.
 
 ## Layout
-`global/` rules for every session · `project/` what a project receives · `INSTALL.md` install and setup steps for an agent · `EVOLVE.md` how the method is reviewed against new evidence · `examples/` a filled project · `SCIENCE.md` sources · `sdd/` this repo's own records.
+`global/` rules for every session · `project/` what a project receives · `INSTALL.md` install and setup steps for an agent · `EVOLVE.md` how the method is reviewed against new evidence · `examples/` a filled project · `assets/` the picture of the method in the README · `SCIENCE.md` sources · `sdd/` this repo's own records.
