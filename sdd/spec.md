@@ -24,7 +24,7 @@ Steps:
 3. [x] `EVOLVE.md`, the review routine, with the pointer in `AGENTS.md` — check: names a trigger, a protocol fixed before the search, the outcomes and who approves
 4. [x] `SCIENCE.md`: new and updated sources, this review as the first row of its Reviews table — check: numbers against the source texts
 5. [x] `INSTALL.md`, `README.md`, example, `VERSION`, Decision 32, `knowledge.md` — check: the script again
-6. [ ] The owner reads the change, answers the questions below and approves the wording — check: approval quoted in `sdd/log.md`
+6. [ ] The owner reads the change, answers the questions below and approves the wording — check: approval quoted in `sdd/log.md` · progress: parallel work approved and pull request asked for (Decision 33); the rest of the wording is up for review there
 Result: 7 rules, global file 19 lines, 11,775 bytes with the example's project section (limit 14,336), every check of the script passes, and it fails on two planted errors. Prediction missed on size: 1,886 words against at most 1,700 (1,555 before, same counter; the 1,536 in the prediction came from another one). Predicted contradiction found: parallel work "never one after another" (S90, S91). Not checked: whether the new wording changes what an agent does; no independent review.
 Owner's explanation: · Differences:
 Closing: · Learned:
@@ -70,6 +70,5 @@ Closing: · Learned:
 - Tasks 0–6 Phases 0–6 — v0 delivered 2026-10-26 (Decision 5)
 
 ## Questions for the owner
-- Parallel work: you had asked for "never one after another"; newer measurements say short pieces cost more and finish later that way, so v0.9.0 runs in parallel only what is long enough. Keep it? (Task 23, Decision 32)
 - In your own words, what is urutau for and how do its parts connect? (goes to What I understand in `knowledge.md`; also closes Task 23)
 - Is a review every three months right, and should it be scheduled? (`EVOLVE.md`)

@@ -190,3 +190,7 @@ Checked: limits, same rule text in both rule files, every cited source exists, n
 Not checked: the effect of the new wording on an agent (Task 24); S104–S106, read by a sub-agent, were not compared again with their pages; most new papers read in part (Depth in `SCIENCE.md`)
 Needs you: approve the wording, above all the parallel-work condition, and answer the questions in `spec.md`; nothing is merged and no project was updated
 Review: none yet
+
+## Decision 33 · 2026-12-31 · by: owner ("aprovo a mudança no trabalho em paralelo, pode abrir o PR") · Parallel work only when each piece is long enough; open the pull request for v0.9.0
+Context: Decision 32 narrowed the owner's earlier request ("never one after another", Decision 23) because of S90 and S91. Options: keep the condition · go back to the earlier rule. Decision: keep it, and open the pull request; merging stays with the owner. Results seen: n/a.
+Consequences: (+) the only contradicted rule is settled by the owner; (−) "long enough" is a judgment, with no threshold: the pilot will show whether it is clear. Still open: the rest of the v0.9.0 wording, the owner's explanation and the review interval. Supersedes: "awaiting the owner's approval" in Decision 32, for parallel work only.
