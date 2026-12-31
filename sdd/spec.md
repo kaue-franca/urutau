@@ -24,9 +24,10 @@ Steps:
 3. [x] `EVOLVE.md`, the review routine, with the pointer in `AGENTS.md` — check: names a trigger, a protocol fixed before the search, the outcomes and who approves
 4. [x] `SCIENCE.md`: new and updated sources, this review as the first row of its Reviews table — check: numbers against the source texts
 5. [x] `INSTALL.md`, `README.md`, example, `VERSION`, Decision 32, `knowledge.md` — check: the script again
-6. [ ] The owner reads the change, answers the questions below and approves the wording — check: approval quoted in `sdd/log.md` · progress: parallel work approved and pull request asked for (Decision 33); the rest of the wording is up for review there
+6. [x] The owner reads the change and approves the wording — check: approval quoted in `sdd/log.md` (Decision 33 for parallel work, Delivery 2 for the merge)
 7. [x] Replace the owner's explanation with showing the work as a picture and by stages (the owner's request, Decision 34) — check: no file outside the log asks the owner to explain, and the script again
 8. [x] The method as a graph in `README.md`, in English (the owner's request) — check: rendered and looked at with two sets of fonts; every rule name in it matches `project/method.md`
+9. [x] Weigh sources also by who stands behind them; mark the weak ones (the owner's request, Decision 35) — check: a script finds every weak source marked and no rule or format row that cites only weak ones, and it fails on a planted row
 Result: 7 rules, global file 19 lines, 11,775 bytes with the example's project section (limit 14,336), every check of the script passes, and it fails on two planted errors. Prediction missed on size: 1,886 words against at most 1,700 (1,555 before, same counter; the 1,536 in the prediction came from another one). Predicted contradiction found: parallel work "never one after another" (S90, S91). Not checked: whether the new wording changes what an agent does; no independent review. After Decision 34: 1,913 words, 11,886 bytes.
 Shown to the owner: · Differences:
 Closing: · Learned:
