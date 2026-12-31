@@ -1,9 +1,6 @@
 # Knowledge — urutau
 <!-- Source numbers (S31 …) point to the Sources table in SCIENCE.md. Old log IDs (EXPL-001, DEC-013) are kept as written in log.md. -->
 
-## What I understand
-<!-- The owner's own words; the agent asks and compares, never writes it. Not written yet (2026-12-30): the question is in `spec.md`. -->
-
 ## Known
 - An outdated instruction file is worse than none: agents followed it against the code in 90.1% of choices, and one sentence giving the code precedence turned that into 91.4% for the code [source: S78, S79] — 2026-12-30
 - Parallel sub-agents cost 1.4–3.3 times the tokens and rarely finish first; the gain is on large tasks, not on short ones [source: S90, S91] — 2026-12-30
@@ -34,8 +31,8 @@
 - Codex loads `~/.codex/AGENTS.md` (masked by `AGENTS.override.md`) — would be checked by: a Codex session on this notebook
 - Devin CLI loads `~/.config/devin/AGENTS.md` as global rules (docs also name `~/.devin/global_rules.md`) — would be checked by: Criterion 4 on the work PC
 - Short reports (understood → result with inline sources → files → next, about ten lines) are easier to follow than the v0.4 draft's three-part shape without losing evidence — would be checked by: the owner's rating in the pilot (upkeep criterion)
-- The map, the owner's explanation at task close and the owner's prediction keep the owner's understanding current at a cost the owner accepts — would be checked by: the pilot (understanding and upkeep criteria); at the first closing (Task 20) an open request got "I don't know", while one question at a time, later the same day, got answers whose differences could be settled (n = 1)
-- Producing an explanation builds understanding better than reading one (S76, S77, not yet read) — would be checked by: reading them; the pilot
+- A picture of the whole and a walk through it by stages keep the owner's understanding current at a cost the owner accepts — would be checked by: the pilot (upkeep criterion)
+- Explaining something yourself may teach more than being shown it (S76, S77, S111, none read), against the owner's choice in Decision 34 — would be checked by: reading them, if the owner's picture of the work falls behind
 - Agents tend to patch symptoms and to add rather than remove — would be checked by: counting second patches on one spot and files added vs deleted per task in the pilot
 - With the project inside the session scratchpad (`/tmp/claude-1000/…`), Claude Code loaded no project CLAUDE.md at all, unexplained (seen in: EXPL-001 in log.md) — would be checked by: the same test with the project outside `/tmp`
 - Moloch 2.x (TeX Live 2025 or later) no longer has the title-page Overfull — would be checked by: building the templates on the owner's notebook
@@ -48,6 +45,7 @@
 | v0.1 split rules G1–G6 / R1–R15 | superseded | the two lists restated each other (~80 lines of overlap) | DEC-013 | — |
 | Rule numbers U1–U9 and coined codes (SC, TEST, TRY, H0/H1, M, L, E) | replaced by names | the owner could not follow replies full of codes | Decision 16 | — |
 | `project/modules/ml.md`, `rl.md` | removed | the method must work for any project; domain checklists become the owner's own skills | Decision 17 | a domain recurs across projects: `git show v0.1.0:modules/ml.md` for the v0.1 text; the v0.2 text is in commit af3f94a |
+| Asking the owner to explain the work back (at closing, What I understand, the pilot check) | removed | it gets in the owner's way: the owner understands by seeing and by stages | Decision 34; at the first closing (Task 20) an open request got "I don't know" | the owner asks for it |
 | Agent's tool and model in `by:` | not adopted | `by: agent` names a role; naming the AI product is what the no-attribution rule excludes | Decision 24 | a model change is suspected of changing results |
 | `scripts/` (install, setup, check), `skills/urutau-setup/`, `project/CLAUDE.md` | removed | tied to specific tools and out of date; an agent follows `INSTALL.md` instead | Decision 18 | `git show afb043a:<path>` |
 | `PLAN.md`, `REFERENCES.md`, `references/`, `guide/index.html`, `CHANGELOG.md` | removed | v0 build history; `SCIENCE.md`, `sdd/log.md` and git tags hold what is still needed | Decision 17 | `git show v0.1.0:<path>` |

@@ -19,7 +19,7 @@ The folders in `skills/` are self-contained skills in the open SKILL.md format; 
 3. If the tool in use reads another file name instead of `AGENTS.md`, add that file with only a pointer to `AGENTS.md` (an import if the tool supports it).
 4. Copy `project/sdd/` to `sdd/`, replacing `{{PROJECT}}`; never overwrite an existing file. If the project keeps its own records elsewhere, propose to the owner how to move them into the three files.
 5. Python projects: set up with uv (`uv init`, `uv add`); if `pyproject.toml` exists, only `uv sync`; put the uv commands in the project section's Commands and "uv only; never `pip install`" in its Constraints.
-6. With the owner: the question and success criteria in `sdd/spec.md`, Task 1 in detail, later tasks one line each; the map in `sdd/knowledge.md`, drafted from the tree, with each purpose confirmed by the owner and unknown ones marked `?` for the first audit; What I understand in the owner's own words (ask, do not draft it). Record the setup choices as Decision 1 in `sdd/log.md`.
+6. With the owner: the question and success criteria in `sdd/spec.md`, Task 1 in detail, later tasks one line each; the map in `sdd/knowledge.md`, drafted from the tree, with each purpose confirmed by the owner and unknown ones marked `?` for the first audit. Show the owner the flow as a picture and go through it part by part. Record the setup choices as Decision 1 in `sdd/log.md`.
 7. Commit on the branch. Merge only when the owner asks.
 
 ## In a project: update

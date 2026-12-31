@@ -22,7 +22,7 @@ Steps:
 4. [ ] Run 5 seeds and a paired bootstrap of the gain — check: all runs in `results/experiment-2/`
 5. [ ] Fill Result and Verdict of Experiment 2 in a new commit; owner review
 Result:
-Owner's explanation: · Differences:
+Shown to the owner: · Differences:
 Closing: · Learned:
 
 ## Next tasks

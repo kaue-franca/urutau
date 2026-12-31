@@ -23,7 +23,7 @@ Steps:
 2. [ ] [parallel] <step that needs no other step's output and writes its own files> — check: <...>
 3. [ ] [parallel] <another independent step: runs at the same time as step 2> — check: <...>
 Result: <observed vs predicted, with evidence>
-Owner's explanation: <in the owner's words, a few lines: how the changed part works and why> · Differences: <where the owner's account and the work differ, and how each was settled: work changed or approved, or the owner shown something; an owner's prediction that missed counts>
+Shown to the owner: <the picture of the whole and the parts walked through, or where they are> · Differences: <what the owner wanted otherwise, and how each was settled: work changed, or the missing part shown>
 Closing: <done | refuted | abandoned → Dead ends> · Learned: <what goes to knowledge.md; what changes for the next tasks>
 
 ## Next tasks

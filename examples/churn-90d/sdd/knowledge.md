@@ -1,8 +1,5 @@
 # Knowledge — churn-90d
 
-## What I understand
-We rank customers so the retention team spends its discounts on the ones most likely to leave. Today it only looks at who has not logged in for 21 days. The model reads the same events and has to beat that rule by 5 points on months nobody has touched, or it is not worth keeping. I am still not sure why the ticket dates arrive late.
-
 ## Known
 - The "no login in 21 days" rule reaches 0.212 ± 0.011 top-decile precision on 2025 data [checked: Experiment 1] — 2026-10-12
 - Leakage often explains gains of complex models over simple baselines [source: Kapoor & Narayanan 2023] — 2026-10-05

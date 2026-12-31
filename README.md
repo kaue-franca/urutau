@@ -1,5 +1,5 @@
 # urutau
-A short method for working with AI agents on any project, based on the scientific method and independent of the agent tool. The agent keeps what was checked apart from what is assumed, predicts before it acts, tests an idea before relying on it, keeps the owner able to explain and judge the work, explains itself in plain words, and leaves records the next session can trust. The method itself is reviewed against new evidence from time to time; the next date is at the top of `SCIENCE.md`.
+A short method for working with AI agents on any project, based on the scientific method and independent of the agent tool. The agent keeps what was checked apart from what is assumed, predicts before it acts, tests an idea before relying on it, shows the owner the work as pictures and in stages so that it can be judged, explains itself in plain words, and leaves records the next session can trust. The method itself is reviewed against new evidence from time to time; the next date is at the top of `SCIENCE.md`.
 
 The method is plain Markdown read through `AGENTS.md`. To install or set it up, ask an agent to follow `INSTALL.md` from this repository.
 
@@ -18,7 +18,7 @@ The method is plain Markdown read through `AGENTS.md`. To install or set it up, 
 ## A project's records (`sdd/`)
 Each file has one job:
 - `spec.md`, what we want and what we are doing: the question, the success criteria, the one current task in detail, next and done tasks in one line each, questions waiting for the owner.
-- `knowledge.md`, what we believe now: what the owner understands, in the owner's own words, what is known (with evidence), what is open (assumed or unexplained), dead ends, and the map of how the files fit together. Lines that no longer hold are replaced, not kept.
+- `knowledge.md`, what we believe now: what is known (with evidence), what is open (assumed or unexplained), dead ends, and the map of how the files fit together. Lines that no longer hold are replaced, not kept.
 - `log.md`, what happened: an append-only record of tries, experiments, decisions and deliveries (what changed, what was checked and what was not).
 
 Version: `VERSION`. History: git tags and the decisions in `sdd/log.md`.
