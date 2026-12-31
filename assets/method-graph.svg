@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1230" width="1680" height="1230" role="img" aria-labelledby="graph-title graph-desc">
+<!-- Why: shows the whole method at a glance in README.md. Update it when a rule name, a step of the session, a record or the review changes. -->
+<title id="graph-title">The urutau method as one graph</title>
+<desc id="graph-desc">Three nested loops. Each step: predict, do, check, report, then the owner approves the next one. Each task: start from the records, repeat the steps, show the owner what changed, write to the records. The method itself: references and problems seen in projects feed a review that proposes changes to the seven rules, which the owner approves.</desc>
+<defs>
+<marker id="s" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0B7A6B"/></marker>
+<marker id="t" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2A56B0"/></marker>
+<marker id="m" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B85C00"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B9C3C1"/></marker>
+<marker id="g2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5A6664"/></marker>
+</defs>
+<rect x="0" y="0" width="1680" height="1230" rx="0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0" />
+<text x="80" y="62" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="700" fill="#1D2524" text-anchor="start" >The urutau method as one graph</text>
+<text x="80" y="94" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="400" fill="#5A6664" text-anchor="start" >Three loops, one inside the other. In black, the points where the owner decides.</text>
+<circle cx="1010" cy="64" r="15" fill="#0B7A6B"/>
+<text x="1010" y="70" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle" >1</text>
+<text x="1034" y="70" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#0B7A6B" text-anchor="start" >each step</text>
+<circle cx="1180" cy="64" r="15" fill="#2A56B0"/>
+<text x="1180" y="70" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle" >2</text>
+<text x="1204" y="70" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#2A56B0" text-anchor="start" >each task</text>
+<circle cx="1356" cy="64" r="15" fill="#B85C00"/>
+<text x="1356" y="70" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle" >3</text>
+<text x="1380" y="70" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" fill="#B85C00" text-anchor="start" >the method itself</text>
+<g>
+<rect x="80" y="140" width="330" height="108" rx="10" fill="#FFFFFF" stroke="#B85C00" stroke-width="2" />
+<text x="245.0" y="179.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#1D2524" text-anchor="middle" >References</text>
+<text x="245.0" y="205.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >known ones, brought up to date,</text>
+<text x="245.0" y="227.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >and new ones, for and against</text>
+<rect x="620" y="140" width="400" height="108" rx="10" fill="#FFFFFF" stroke="#B85C00" stroke-width="2" />
+<text x="820.0" y="179.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#1D2524" text-anchor="middle" >Review of the method</text>
+<text x="820.0" y="205.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >every 3 months, or when something changes</text>
+<text x="820.0" y="227.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >EVOLVE.md</text>
+<rect x="1240" y="140" width="360" height="108" rx="10" fill="#FFFFFF" stroke="#B85C00" stroke-width="2" />
+<text x="1420.0" y="179.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#1D2524" text-anchor="middle" >Why each rule exists</text>
+<text x="1420.0" y="205.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >sources and past reviews</text>
+<text x="1420.0" y="227.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >SCIENCE.md</text>
+<path d="M410 194H612" fill="none" stroke="#B85C00" stroke-width="3" stroke-linejoin="round"  marker-end='url(#m)'/>
+<text x="511" y="182" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#B85C00" text-anchor="middle" stroke="#FFFFFF" stroke-width="6" paint-order="stroke" stroke-linejoin="round">evidence</text>
+<path d="M1020 194H1232" fill="none" stroke="#B85C00" stroke-width="3" stroke-linejoin="round"  marker-end='url(#m)'/>
+<text x="1126" y="182" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#B85C00" text-anchor="middle" stroke="#FFFFFF" stroke-width="6" paint-order="stroke" stroke-linejoin="round">records what it found</text>
+</g>
+<g>
+<rect x="80" y="390" width="1520" height="128" rx="14" fill="#F3F6F5" stroke="#B9C3C1" stroke-width="1.5" />
+<text x="100" y="420" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#1D2524" text-anchor="start" >The 7 rules</text>
+<text x="222" y="420" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="start" >method.md, copied into each project. They always apply; the dotted line shows where each one weighs most.</text>
+<rect x="100" y="438" width="196" height="62" rx="8" fill="#FFFFFF" stroke="#5A6664" stroke-width="1.5" />
+<text x="198.0" y="465" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#1D2524" text-anchor="middle" >One task,</text>
+<text x="198.0" y="486" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#1D2524" text-anchor="middle" >the owner’s pace</text>
+<rect x="314" y="438" width="196" height="62" rx="8" fill="#FFFFFF" stroke="#5A6664" stroke-width="1.5" />
+<text x="412.0" y="465" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#1D2524" text-anchor="middle" >Predict,</text>
+<text x="412.0" y="486" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#1D2524" text-anchor="middle" >then check</text>
+<rect x="528" y="438" width="196" height="62" rx="8" fill="#FFFFFF" stroke="#5A6664" stroke-width="1.5" />
+<text x="626.0" y="465" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#1D2524" text-anchor="middle" >Tries and</text>
+<text x="626.0" y="486" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#1D2524" text-anchor="middle" >experiments</text>
+<rect x="742" y="438" width="196" height="62" rx="8" fill="#FFFFFF" stroke="#5A6664" stroke-width="1.5" />
+<text x="840.0" y="465" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#1D2524" text-anchor="middle" >Everything</text>
+<text x="840.0" y="486" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#1D2524" text-anchor="middle" >has a why</text>
+<rect x="956" y="438" width="196" height="62" rx="8" fill="#FFFFFF" stroke="#5A6664" stroke-width="1.5" />
+<text x="1054.0" y="475" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#1D2524" text-anchor="middle" >Evidence</text>
+<rect x="1170" y="438" width="196" height="62" rx="8" fill="#FFFFFF" stroke="#5A6664" stroke-width="1.5" />
+<text x="1268.0" y="465" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#1D2524" text-anchor="middle" >Push back</text>
+<text x="1268.0" y="486" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#1D2524" text-anchor="middle" >with evidence</text>
+<rect x="1384" y="438" width="196" height="62" rx="8" fill="#FFFFFF" stroke="#5A6664" stroke-width="1.5" />
+<text x="1482.0" y="465" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#1D2524" text-anchor="middle" >Shared</text>
+<text x="1482.0" y="486" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" fill="#1D2524" text-anchor="middle" >understanding</text>
+</g>
+<g>
+<path d="M900 248V382" fill="none" stroke="#B85C00" stroke-width="3" stroke-linejoin="round"  marker-end='url(#m)'/>
+<rect x="762.0" y="300" width="276" height="36" rx="18" fill="#1D2524" stroke="#1D2524" stroke-width="0" />
+<text x="900" y="324" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle" >the owner approves the change</text>
+<path d="M1420 248V382" fill="none" stroke="#B85C00" stroke-width="3" stroke-linejoin="round"  marker-end='url(#m)'/>
+<text x="1434" y="323" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#B85C00" text-anchor="start" stroke="#FFFFFF" stroke-width="6" paint-order="stroke" stroke-linejoin="round">supports each rule</text>
+</g>
+<g>
+<rect x="346" y="590" width="988" height="222" rx="14" fill="#F3F6F5" stroke="#0B7A6B" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>
+</g>
+<g>
+<rect x="80" y="612" width="212" height="122" rx="10" fill="#FFFFFF" stroke="#2A56B0" stroke-width="2" />
+<text x="186.0" y="658.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#1D2524" text-anchor="middle" >Start</text>
+<text x="186.0" y="684.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >read the records,</text>
+<text x="186.0" y="706.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >run the checks</text>
+</g>
+<g>
+<rect x="368" y="612" width="212" height="122" rx="10" fill="#FFFFFF" stroke="#0B7A6B" stroke-width="2" />
+<text x="474.0" y="658.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#1D2524" text-anchor="middle" >Predict</text>
+<text x="474.0" y="684.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >the expected result,</text>
+<text x="474.0" y="706.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >what would disprove it</text>
+<rect x="612" y="612" width="212" height="122" rx="10" fill="#FFFFFF" stroke="#0B7A6B" stroke-width="2" />
+<text x="718.0" y="658.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#1D2524" text-anchor="middle" >Do</text>
+<text x="718.0" y="684.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >one small step,</text>
+<text x="718.0" y="706.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >inside the scope</text>
+<rect x="856" y="612" width="212" height="122" rx="10" fill="#FFFFFF" stroke="#0B7A6B" stroke-width="2" />
+<text x="962.0" y="658.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#1D2524" text-anchor="middle" >Check</text>
+<text x="962.0" y="684.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >with evidence, using a</text>
+<text x="962.0" y="706.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >check that can fail</text>
+<rect x="1100" y="612" width="212" height="122" rx="10" fill="#FFFFFF" stroke="#0B7A6B" stroke-width="2" />
+<text x="1206.0" y="658.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#1D2524" text-anchor="middle" >Report</text>
+<text x="1206.0" y="684.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >what came out and what</text>
+<text x="1206.0" y="706.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >was not checked</text>
+</g>
+<g>
+<rect x="1388" y="612" width="212" height="122" rx="10" fill="#FFFFFF" stroke="#2A56B0" stroke-width="2" />
+<text x="1494.0" y="658.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#1D2524" text-anchor="middle" >Close</text>
+<text x="1494.0" y="684.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >show what changed:</text>
+<text x="1494.0" y="706.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >the whole, then the parts</text>
+</g>
+<g>
+</g>
+<g>
+<path d="M292 673.0H360" fill="none" stroke="#2A56B0" stroke-width="3" stroke-linejoin="round"  marker-end='url(#t)'/>
+<path d="M1312 673.0H1380" fill="none" stroke="#2A56B0" stroke-width="3" stroke-linejoin="round"  marker-end='url(#t)'/>
+</g>
+<g>
+<path d="M580 673.0H605" fill="none" stroke="#0B7A6B" stroke-width="3" stroke-linejoin="round"  marker-end='url(#s)'/>
+<path d="M824 673.0H849" fill="none" stroke="#0B7A6B" stroke-width="3" stroke-linejoin="round"  marker-end='url(#s)'/>
+<path d="M1068 673.0H1093" fill="none" stroke="#0B7A6B" stroke-width="3" stroke-linejoin="round"  marker-end='url(#s)'/>
+<path d="M1206 734V772H474V742" fill="none" stroke="#0B7A6B" stroke-width="3" stroke-linejoin="round"  marker-end='url(#s)'/>
+<circle cx="560" cy="772" r="15" fill="#0B7A6B"/>
+<text x="560" y="778" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle" >1</text>
+<rect x="713.0" y="754" width="254" height="36" rx="18" fill="#1D2524" stroke="#1D2524" stroke-width="0" />
+<text x="840" y="778" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle" >the owner approves the step</text>
+<text x="1070" y="762" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#0B7A6B" text-anchor="middle" stroke="#F3F6F5" stroke-width="6" paint-order="stroke" stroke-linejoin="round">next step</text>
+</g>
+<g>
+<path d="M198.0 500C198.0 563.0 186 543.0 186 606" fill="none" stroke="#5A6664" stroke-width="1.6" stroke-dasharray="1 5" stroke-linecap="round"/>
+<path d="M412.0 500C412.0 563.0 448 543.0 448 606" fill="none" stroke="#5A6664" stroke-width="1.6" stroke-dasharray="1 5" stroke-linecap="round"/>
+<path d="M626.0 500C626.0 563.0 500 543.0 500 606" fill="none" stroke="#5A6664" stroke-width="1.6" stroke-dasharray="1 5" stroke-linecap="round"/>
+<path d="M840.0 500C840.0 563.0 718 543.0 718 606" fill="none" stroke="#5A6664" stroke-width="1.6" stroke-dasharray="1 5" stroke-linecap="round"/>
+<path d="M1054.0 500C1054.0 563.0 962 543.0 962 606" fill="none" stroke="#5A6664" stroke-width="1.6" stroke-dasharray="1 5" stroke-linecap="round"/>
+<path d="M1268.0 500C1268.0 563.0 1206 543.0 1206 606" fill="none" stroke="#5A6664" stroke-width="1.6" stroke-dasharray="1 5" stroke-linecap="round"/>
+<path d="M1482.0 500C1482.0 563.0 1494 543.0 1494 606" fill="none" stroke="#5A6664" stroke-width="1.6" stroke-dasharray="1 5" stroke-linecap="round"/>
+</g>
+<g>
+<rect x="80" y="930" width="1520" height="176" rx="14" fill="#F3F6F5" stroke="#B9C3C1" stroke-width="1.5" />
+<text x="100" y="962" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#1D2524" text-anchor="start" >The project’s records</text>
+<text x="320" y="962" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="start" >the sdd/ folder, one job per file</text>
+<rect x="100" y="980" width="480" height="106" rx="10" fill="#FFFFFF" stroke="#2A56B0" stroke-width="2" />
+<text x="340.0" y="1018.0" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#1D2524" text-anchor="middle" >knowledge.md</text>
+<text x="340.0" y="1044.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >what is known, what is open, what did not</text>
+<text x="340.0" y="1066.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >work and the map of how it all connects</text>
+<rect x="620" y="980" width="440" height="106" rx="10" fill="#FFFFFF" stroke="#2A56B0" stroke-width="2" />
+<text x="840.0" y="1018.0" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#1D2524" text-anchor="middle" >spec.md</text>
+<text x="840.0" y="1044.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >what is wanted and the current task,</text>
+<text x="840.0" y="1066.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >with criteria that can fail</text>
+<rect x="1100" y="980" width="480" height="106" rx="10" fill="#FFFFFF" stroke="#2A56B0" stroke-width="2" />
+<text x="1340.0" y="1018.0" font-family="'JetBrains Mono', Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#1D2524" text-anchor="middle" >log.md</text>
+<text x="1340.0" y="1044.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >what happened: tries, experiments,</text>
+<text x="1340.0" y="1066.0" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5A6664" text-anchor="middle" >decisions and deliveries; append-only</text>
+<path d="M186 930V742" fill="none" stroke="#2A56B0" stroke-width="3" stroke-linejoin="round"  marker-end='url(#t)'/>
+<text x="200" y="846" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#2A56B0" text-anchor="start" stroke="#FFFFFF" stroke-width="6" paint-order="stroke" stroke-linejoin="round">the next session</text>
+<text x="200" y="868" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#2A56B0" text-anchor="start" stroke="#FFFFFF" stroke-width="6" paint-order="stroke" stroke-linejoin="round">reads from here</text>
+<path d="M840 812V922" fill="none" stroke="#2A56B0" stroke-width="3" stroke-linejoin="round"  marker-end='url(#t)'/>
+<text x="856" y="868" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#2A56B0" text-anchor="start" stroke="#FFFFFF" stroke-width="6" paint-order="stroke" stroke-linejoin="round">ticks the step, updates the map, commits</text>
+<path d="M1494 734V922" fill="none" stroke="#2A56B0" stroke-width="3" stroke-linejoin="round"  marker-end='url(#t)'/>
+<rect x="1396.0" y="820" width="196" height="36" rx="18" fill="#1D2524" stroke="#1D2524" stroke-width="0" />
+<text x="1494" y="844" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle" >owner sees, approves</text>
+<text x="1480" y="888" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#2A56B0" text-anchor="end" stroke="#FFFFFF" stroke-width="6" paint-order="stroke" stroke-linejoin="round">writes what was kept</text>
+<circle cx="186" cy="900" r="15" fill="#2A56B0"/>
+<text x="186" y="906" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle" >2</text>
+</g>
+<g>
+<path d="M100 1033.0H40V318H720V256" fill="none" stroke="#B85C00" stroke-width="3" stroke-linejoin="round"  marker-end='url(#m)'/>
+<circle cx="40" cy="560" r="15" fill="#B85C00"/>
+<text x="40" y="566" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle" >3</text>
+<text x="80" y="306" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="500" fill="#B85C00" text-anchor="start" stroke="#FFFFFF" stroke-width="6" paint-order="stroke" stroke-linejoin="round">where the method got in the way or missed an error, as seen in projects</text>
+</g>
+<text x="80" y="1156" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="500" fill="#1D2524" text-anchor="start" >The step repeats inside the task. The task writes to the records, and the next one starts from them.</text>
+<text x="80" y="1183" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="500" fill="#1D2524" text-anchor="start" >What projects show and new references feed the review, which proposes changes to the rules.</text>
+</svg>

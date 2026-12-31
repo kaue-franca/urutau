@@ -5,7 +5,7 @@
 <!-- - <claim> [checked: Experiment 1] — <date> -->
 
 ## Open
-<!-- Assumed, or seen but not explained yet. - <assumption | observation (seen in: Try n)> — would be checked by: <experiment or observation> -->
+<!-- Assumed, or seen but not explained yet. - <assumption | observation (seen in: Try n)> — would be checked by: <experiment or observation>. Lines starting with `urutau:` record where the method got in the way or missed an error. -->
 
 ## Dead ends
 <!-- Refuted or abandoned ideas and tasks, and deleted code (rule: Tries and experiments). -->
@@ -13,9 +13,9 @@
 |---|---|---|---|---|
 
 ## Map
-<!-- How the work fits together (rule: Shared understanding). First the flow in one line, then one row per core file and one per folder for the rest (code included; code files also keep their own `Why:` line). Update it in the same commit that adds, moves or deletes a file.
-     Status sets how deeply the owner reviews it: core — the owner reads it and can explain it · support — the owner knows its purpose, what it reads and what it feeds · one-off — has a removal date or task · legacy or ? — the next audit decides. -->
-Flow: <source → step → output>
+<!-- How the work fits together (rule: Shared understanding). First the flow as a small diagram or one line (what the owner looks at first), then one row per core file and one per folder for the rest (code included; code files also keep their own `Why:` line). Update it in the same commit that adds, moves or deletes a file.
+     Status sets how deeply the owner reviews it: core — shown to the owner part by part, and its changes reviewed closely · support — the owner knows its purpose, what it reads and what it feeds · one-off — has a removal date or task · legacy or ? — the next audit decides. -->
+Flow: <source → step → output; a diagram in a text format once it has branches>
 
 | Path | Why it exists | Reads → feeds | Status |
 |---|---|---|---|
