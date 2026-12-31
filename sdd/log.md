@@ -200,3 +200,15 @@ Context: the owner understands by seeing and by stages, and the explanation back
 Results seen: no (no pilot yet). Evidence: S110 supports stages; S111 says explaining yourself also helps; both seen only as search excerpts.
 Consequences: (+) fits how the owner learns; closing a task no longer waits for a text; (−) a wrong picture in the owner's head shows only if the owner points it out, and nothing in the pilot measures the owner's understanding now.
 Supersedes: the owner's explanation of Decisions 24, 25 and 31; the pilot check of Decision 27; What I understand in Decision 32; "the owner's explanation" as open in Decision 33.
+
+## Decision 35 · 2026-12-31 · by: owner ("não um repositório X desconhecido [...] de preferência, né, quando você tem base em papers, trabalhos, ou repositórios de grandes empresas ou de pesquisadores importantes") + agent (wording) · Weigh sources also by who stands behind them; mark the weak ones
+Context: the review routine weighed sources by type of study only. Options: remove the sources by unknown authors · keep and mark them, and never let one carry a rule or a wording alone. Decision: the second, because some of them argue against parts of this method, and dropping them would hide that. The criterion is in `EVOLVE.md`, step 3.
+Results seen: yes, the sources had been read. Marked weak: S33, S88, S89, S93, S94; the owner was first told of four, and S33 was found when the title pages were checked. "Critical rules first" and "re-read the rules after a long stretch" are now owner-preference: only a weak source supported each.
+Consequences: (+) it is visible how much each rule rests on; (−) who signs a paper is a rough sign of quality, not proof; most other 2026 sources are preprints too, and their citations were not checked. No text in `global/`, `project/` or `INSTALL.md` changes, so `VERSION` stays 0.9.0.
+
+## Delivery 2 · 2026-12-31 · by: agent · v0.9.0 merged into `master`, at the owner's word ("Sim", to merging it as it was) (Task 23)
+Changed since Delivery 1: the work is shown as a picture and by stages, with no explaining back (Decision 34) · the graph in `README.md` · after the merge, on its own pull request: the source criterion and the weak marks (Decision 35) · added `assets/method-graph.svg` · nothing deleted
+Checked: at the merge b805d2b the files of `master` are the same as those of the reviewed branch (277babf); the limits, the same rule text in both rule files and every cited source, by script; the graph rendered with two sets of fonts
+Not checked: the effect of the new wording on an agent (Task 24); citation counts of the sources; the README opened in a browser on its site
+Needs you: update each project and the global rules on your machines (`INSTALL.md`); say whether a review every three months is right and should be scheduled
+Review: none by an agent with no prior context

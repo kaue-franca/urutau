@@ -4,11 +4,11 @@
 ## Known
 - An outdated instruction file is worse than none: agents followed it against the code in 90.1% of choices, and one sentence giving the code precedence turned that into 91.4% for the code [source: S78, S79] — 2026-12-30
 - Parallel sub-agents cost 1.4–3.3 times the tokens and rarely finish first; the gain is on large tasks, not on short ones [source: S90, S91] — 2026-12-30
-- An agent's review finds only part of the errors (F1 under 30% on planted errors), and repeating it in the same session does not help [source: S88] — 2026-12-30
+- An agent's review finds only part of the errors (F1 under 30% on planted errors), and repeating it in the same session does not help; one small study by one author [source: S88, weak] — 2026-12-30
 - With AI help people learned less of a new library (quiz −15.4%, 52 people, randomized), unless they asked for explanations (small groups) [source: S85] — 2026-12-30
 - The "7%" in S31's introduction is relative (61.95 vs 57.77, 4.2 points), so it agrees with its results section [checked: computed from Table 5 of v3, 2026-12-30] — 2026-12-30
 - Context files did not significantly improve coding-task success; developer-written files +2.4% (not significant), cost up to +19% [source: S31] — 2026-10-26
-- Instruction-following drops with instruction count; early instructions are favoured; failures are mostly silent omissions [source: S33]; with a single simple instruction, file size and position made no detectable difference [source: S93] — 2026-12-30
+- Instruction-following drops with instruction count; early instructions are favoured; failures are mostly silent omissions [source: S33, weak]; with a single simple instruction, file size and position made no detectable difference [source: S93, weak] — 2026-12-30
 - Claude Code strips block-level HTML comments from CLAUDE.md before injecting it [source: S29] — 2026-10-26
 - Codex and Devin document no `@` import syntax; their AGENTS.md must be self-contained [source: S30, S54] — 2026-11-22
 - Claude Code loads `@` imports from `~/.claude/CLAUDE.md` without a prompt, and nested project imports (`CLAUDE.md` → `@AGENTS.md` → `@<file>`) [checked: fresh-HOME test 2026-10-26; EXPL-001 in log.md] — 2026-11-22
